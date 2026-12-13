@@ -25,11 +25,11 @@ python -m pytest tests -q
 ## Limits
 - **This is a stress test, not a typical plant.** Shortage causes are planted on purpose, so the line
   stops far more often than a healthy plant's would: across the five dev seeds (42-46) it stops on
-  34-41 of 155 working days and loses 20-23% of planned packs (seed 42: 36 days, 20%).
+  34-41 of 155 working days and loses 20-23% of planned packs (seed 42: 36 days, 20%). Results describe
+  how the methods behave under heavy shortage pressure, not expected savings at a real site.
 - Large plan increases (+25-40%) happen 5 times per run: 2 planted and 3 as normal business. In the
   dev seeds, 12 of the 15 normal ones stopped the line too, often by tipping a part already squeezed
-  by another cause. Both causes are credited. Results describe how the methods behave under heavy
-  shortage pressure, not expected savings at a real site.
+  by another cause. Both causes are credited.
 - **Emails and shift notes come from templates.** They use a fixed set of sentence patterns with varied
   part names, date formats and reply quotes. Real messages are far more varied, so text-extraction
   accuracy here will be **higher than it would be on real email**.
