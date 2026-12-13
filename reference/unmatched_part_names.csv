@@ -1,0 +1,36 @@
+tidied,kind,occurrences,sources,spellings
+bms master,name,7,production.stop_reason|shift_notes,BMS MASTER / BMS master
+bms slave,name,1,shipments.part_id,BMS slave
+bms-master,name,7,production.stop_reason|shift_notes,BMS-MASTER
+busbar 150,name,8,production.stop_reason|shift_notes,BUSBAR 150 / busbar 150
+busbar 300,name,2,shift_notes,busbar 300
+busbar cu 150,name,2,shift_notes,Busbar Cu 150
+busbar cu 300,name,2,supplier_emails,Busbar Cu 300
+busbar-150,name,3,production.stop_reason|shift_notes,BUSBAR-150
+contactors,name,1,shift_notes,contactors
+cool plate al,name,1,shift_notes,Cool Plate Al
+coolant hoses,name,2,supplier_emails,coolant hoses
+cooling plates,name,3,supplier_emails,cooling plates
+encl lid,name,6,production.stop_reason|shift_notes|supplier_emails,ENCL LID
+encl tray,name,2,shift_notes|shipments.part_id,ENCL TRAY
+fuse 400a,name,1,supplier_emails,fuse 400A
+gasket,name,7,shift_notes|supplier_emails,gasket
+gaskets,name,2,shift_notes,gaskets
+high voltage harness,name,5,production.stop_reason|shift_notes,high voltage harness
+hv connectors,name,3,production.stop_reason|shift_notes,HV CONNECTORS / HV connectors
+hv harness,name,1,production.stop_reason,HV HARNESS
+hv plug,name,2,production.stop_reason|shift_notes,HV plug
+hv-harn,name,2,shift_notes,HV-HARN
+label kits,name,3,shift_notes|supplier_emails,label kits
+lid,name,2,production.stop_reason,lid
+lv harness,name,16,production.stop_reason|shift_notes|supplier_emails,LV HARNESS / LV harness
+lv-harn,name,12,production.stop_reason|shift_notes,LV-HARN
+m6 bolts,name,1,supplier_emails,M6 bolts
+master bms board,name,6,production.stop_reason|shift_notes,MASTER BMS BOARD / master BMS board
+pack lid,name,7,production.stop_reason|shift_notes|shipments.part_id,PACK LID / pack lid
+pack seal,name,5,shift_notes,pack seal
+pressure vent,name,1,shipments.part_id,pressure vent
+sense harness,name,14,production.stop_reason|shift_notes,SENSE HARNESS / sense harness
+slave boards,name,2,shift_notes|shipments.part_id,slave boards
+tray,name,2,supplier_emails,tray
+p099,unknown_part_id,1,shipments.part_id,P099

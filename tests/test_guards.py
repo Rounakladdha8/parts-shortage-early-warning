@@ -36,10 +36,35 @@ def test_alias_file_only_contains_names_seen_in_raw_data():
     path = ROOT / "reference" / "part_aliases.csv"
     if not path.exists():
         pytest.skip("alias file is written by hand in Phase 2")
-    raw = " ".join(f.read_text(encoding="utf-8").lower() for f in (ROOT / "data" / "raw").iterdir())
-    aliases = pd.read_csv(path, dtype=str)
-    missing = [a for a in aliases["alias"] if a.strip().lower() not in raw]
+    from src.pipeline.parts_lookup import load_aliases, tidy
+    raw = tidy(" ".join(f.read_text(encoding="utf-8") for f in (ROOT / "data" / "raw").iterdir()))
+    aliases = load_aliases(path)                 # also checks columns and alias clashes
+    missing = [a for a in aliases["alias"] if tidy(a) not in raw]
     assert not missing, f"aliases not found in raw data: {missing}"
+
+
+def test_alias_file_points_to_real_parts():
+    path = ROOT / "reference" / "part_aliases.csv"
+    if not path.exists():
+        pytest.skip("alias file is written by hand in Phase 2")
+    from src.pipeline.parts_lookup import PartResolver, load_aliases
+    parts = pd.read_csv(ROOT / "data" / "raw" / "parts.csv", dtype=str, keep_default_na=False)
+    PartResolver(parts, load_aliases(path))      # raises if an alias uses an unknown part id
+
+
+def test_every_listed_name_is_resolvable():
+    """Every name the listing tool found must now resolve (except unknown part IDs, which are rejected)."""
+    listed = ROOT / "reference" / "unmatched_part_names.csv"
+    path = ROOT / "reference" / "part_aliases.csv"
+    if not (path.exists() and listed.exists()):
+        pytest.skip("needs the alias file and the listing")
+    from src.pipeline.parts_lookup import PartResolver, load_aliases
+    parts = pd.read_csv(ROOT / "data" / "raw" / "parts.csv", dtype=str, keep_default_na=False)
+    res = PartResolver(parts, load_aliases(path))
+    names = pd.read_csv(listed, dtype=str)
+    names = names[names["kind"] == "name"]
+    unresolved = [n for n in names["tidied"] if res.resolve(n)[0] is None]
+    assert not unresolved, unresolved
 
 
 # ---------------------------------------------------------------- prove the guard can fail

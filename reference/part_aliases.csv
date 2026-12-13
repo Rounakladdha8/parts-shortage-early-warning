@@ -1,0 +1,35 @@
+part_id	alias
+P002	bms master
+P002	bms-master
+P002	master bms board
+P003	bms slave
+P003	slave boards
+P004	busbar 150
+P004	busbar-150
+P004	busbar cu 150
+P005	busbar 300
+P005	busbar cu 300
+P012	contactors
+P006	cool plate al
+P006	cooling plates
+P014	coolant hoses
+P008	encl lid
+P008	lid
+P008	pack lid
+P007	encl tray
+P007	tray
+P013	fuse 400a
+P015	gasket
+P015	gaskets
+P015	pack seal
+P010	high voltage harness
+P010	hv harness
+P010	hv-harn
+P019	hv connectors
+P019	hv plug
+P020	label kits
+P011	lv harness
+P011	lv-harn
+P011	sense harness
+P016	m6 bolts
+P018	pressure vent
