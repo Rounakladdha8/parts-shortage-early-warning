@@ -1,0 +1,13 @@
+{
+  "overdue_grace_days": 2,
+  "email_buffer_days": 0,
+  "use_emails": true,
+  "use_count_gaps": true,
+  "count_gap_days": 1,
+  "use_usage_ratio": true,
+  "usage_lookback_days": 3,
+  "usage_ratio_min": 1.15,
+  "usage_ratio_max": 2.0,
+  "use_note_alerts": true,
+  "note_alert_days": 5
+}

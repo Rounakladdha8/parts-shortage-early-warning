@@ -11,6 +11,7 @@
 SELECT
     s.po_id,
     s.part_id,
+    s.order_date,
     s.qty_ordered                                           AS qty,
     s.promised_date,
     CASE WHEN s.promised_date <= :asof

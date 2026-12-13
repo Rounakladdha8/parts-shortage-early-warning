@@ -24,6 +24,18 @@ def test_heldout_seeds_untouched():
     assert C.DEV_SEEDS == [42, 43, 44, 45, 46]
 
 
+def test_warning_settings_are_frozen():
+    """Rule 5c: the official and secondary settings may not change after the held-out test is defined."""
+    import json
+    frozen = dict(overdue_grace_days=2, email_buffer_days=0, use_count_gaps=True, count_gap_days=1,
+                  use_usage_ratio=True, usage_lookback_days=3, usage_ratio_min=1.15, usage_ratio_max=2.0,
+                  use_note_alerts=True, note_alert_days=5)
+    official = json.loads((ROOT / "src" / "evaluate" / "chosen_setting.json").read_text())
+    secondary = json.loads((ROOT / "src" / "evaluate" / "secondary_setting.json").read_text())
+    assert official == {**frozen, "use_emails": False}
+    assert secondary == {**frozen, "use_emails": True}
+
+
 def test_generator_never_writes_the_alias_file():
     """The alias file must be written by hand, not produced from the generator's own alias list."""
     for f in (ROOT / "src" / "generate").glob("*.py"):

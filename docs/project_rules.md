@@ -66,3 +66,39 @@ method may use **only what was known by the end of day *d***:
 - **Reported for each method** on the 20 held-out runs: line-stop days, days of warning before each
   shortage, missed shortages and false alarms.
 - If the early warning does not beat the projection baseline, that is the result, and it is reported.
+
+### 5a. Definitions fixed before any Phase 5 result (written 2026-12-12)
+- **Alert:** a method flags part *p* at the end of day *d*. Alerts for the same part less than 8 days
+  apart belong to one **alert episode**; the episode starts on its first alert day.
+- **Response (identical for all methods):** at the start of each alert episode, the buyer expedites
+  **5 days of normal use** of the part (120 packs/day × `qty_per_unit` × 5), arriving at the start of
+  day *d* + 3. The simulator is re-run with these deliveries added and its line-stop days counted.
+- **Open-loop replay (a known limit):** alerts are computed on the data of the world *without*
+  responses, then the responses are applied. In reality an expedite would also change later data
+  and later alerts. The same simplification applies to every method.
+- **Shortage event:** a true event from the answer key (no-response world). Events whose first stop
+  is on or before the first alert day (rule 4 warm-up) are left out of caught/missed.
+- **Caught:** the method alerted that part on at least one day from 14 days to 1 day before the
+  first stop. **Days of warning** = first stop − earliest such alert day. **Missed** otherwise.
+- **False alarm:** an alert episode that starts outside any true event of that part (first stop to
+  last stop + 3 days) and is not followed by an event of that part starting within 14 days.
+  Episodes that start during an event are counted separately as **alerts during a stop**.
+- **Line-stop days:** days with at least one material stop, in the world with responses.
+
+### 5b. Tuning (seeds 42-46 only)
+- Every setting tried is listed in the results, not only the winner.
+- **Selection rule:** among the early-warning settings whose total false alarms on seeds 42-46 are
+  no more than the projection baseline's, pick the one with the fewest total line-stop days
+  (ties: fewer false alarms, then the simpler setting). If none qualifies, pick the fewest false
+  alarms and say so.
+- The chosen setting is frozen before seeds 1001-1020 are generated, and run on them exactly once.
+
+### 5c. Frozen for the held-out test (decided 2026-12-12, after the dev results, before seeds 1001-1020 existed)
+- **Official early warning = "no emails"** (`src/evaluate/chosen_setting.json`), picked by the 5b rule:
+  no setting was as quiet as the projection baseline on seeds 42-46 (92 false alarms; the
+  quietest early-warning setting had 99), so the rule's fallback (fewest false alarms) applied.
+- **Secondary = "all evidence"** (`src/evaluate/secondary_setting.json`, the defaults). It is reported
+  on the held-out seeds clearly labelled *secondary*: it was chosen for reporting after the dev
+  results were seen, so it is not the official result.
+- Both files, the response, the scoring and the code are frozen. Seeds 1001-1020 are generated and
+  run **once** (`python -m src.evaluate.final_test`); nothing is changed after seeing the results.
