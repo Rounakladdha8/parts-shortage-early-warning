@@ -30,17 +30,32 @@ def test_generator_never_writes_the_alias_file():
         assert "part_aliases" not in f.read_text(encoding="utf-8"), f
 
 
-def test_alias_file_only_contains_names_seen_in_raw_data():
-    """Every alias in reference/part_aliases.csv must be a string that really appears in data/raw.
-    (Skipped until the file is written in Phase 2.)"""
+@pytest.fixture(scope="module")
+def dev_raw_dirs(tmp_path_factory):
+    """Raw folders for all build/tune seeds 42-46. Dev runs are regenerated in a temp folder if absent."""
+    from src.generate.generate import generate
+    dirs = [ROOT / "data" / "raw"]
+    for s in C.DEV_SEEDS[1:]:
+        d = ROOT / "data" / "dev_runs" / f"seed_{s}" / "raw"
+        if not d.exists():
+            base = tmp_path_factory.mktemp(f"seed_{s}")
+            generate(s, base / "raw", base / "answers")
+            d = base / "raw"
+        dirs.append(d)
+    return dirs
+
+
+def test_alias_file_only_contains_names_seen_in_raw_data(dev_raw_dirs):
+    """Every alias in reference/part_aliases.csv must be a string that really appears in the raw
+    data of a build/tune seed (42-46). (Skipped until the file is written in Phase 2.)"""
     path = ROOT / "reference" / "part_aliases.csv"
     if not path.exists():
         pytest.skip("alias file is written by hand in Phase 2")
     from src.pipeline.parts_lookup import load_aliases, tidy
-    raw = tidy(" ".join(f.read_text(encoding="utf-8") for f in (ROOT / "data" / "raw").iterdir()))
+    raw = tidy(" ".join(f.read_text(encoding="utf-8") for d in dev_raw_dirs for f in d.iterdir()))
     aliases = load_aliases(path)                 # also checks columns and alias clashes
     missing = [a for a in aliases["alias"] if tidy(a) not in raw]
-    assert not missing, f"aliases not found in raw data: {missing}"
+    assert not missing, f"aliases not found in raw data of seeds 42-46: {missing}"
 
 
 def test_alias_file_points_to_real_parts():
@@ -65,6 +80,19 @@ def test_every_listed_name_is_resolvable():
     names = names[names["kind"] == "name"]
     unresolved = [n for n in names["tidied"] if res.resolve(n)[0] is None]
     assert not unresolved, unresolved
+
+
+@pytest.mark.parametrize("seed_index", [1, 2, 3, 4], ids=["seed_43", "seed_44", "seed_45", "seed_46"])
+def test_every_name_in_dev_seeds_is_resolvable(dev_raw_dirs, seed_index):
+    """Every part name found in dev seeds 43-46 must resolve through parts.csv or the alias file
+    (unknown part IDs such as P099 are rejected by the cleaner, so they are not counted)."""
+    path = ROOT / "reference" / "part_aliases.csv"
+    if not path.exists():
+        pytest.skip("alias file is written by hand in Phase 2")
+    from src.pipeline.list_part_names import list_names
+    names, _ = list_names([dev_raw_dirs[seed_index]], new_only=True)
+    missing = sorted(names.loc[names["kind"] == "name", "tidied"]) if len(names) else []
+    assert not missing, f"{len(missing)} names not in reference/part_aliases.csv: {missing}"
 
 
 # ---------------------------------------------------------------- prove the guard can fail

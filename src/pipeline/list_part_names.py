@@ -3,7 +3,9 @@
 This is the starting point for the HAND-WRITTEN alias file reference/part_aliases.csv.
 It reads only data/raw/.
 
-    python -m src.pipeline.list_part_names
+    python -m src.pipeline.list_part_names                       # seed 42 (data/raw)
+    python -m src.pipeline.list_part_names --dev --new-only      # dev seeds 43-46, only names the
+                                                                 # alias file does not cover yet
 
 Where part names appear:
   structured: shipments.part_id, inventory_counts.part_id,
@@ -17,14 +19,18 @@ single spaces) it is:
   * a name that appears in parts.csv
 Output: printed table + reference/unmatched_part_names.csv (a helper, regenerated each run).
 """
+import argparse
 import re
 from collections import defaultdict
 from pathlib import Path
 
 import pandas as pd
 
+from .parts_lookup import ALIAS_FILE, load_aliases
+
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"
+DEV_RAW = [ROOT / "data" / "dev_runs" / f"seed_{s}" / "raw" for s in (43, 44, 45, 46)]
 ID_FORMAT = re.compile(r"^p-?(\d{3})$")
 
 STOP_REASON = re.compile(r"^(?:material shortage\s*-\s*|matl short\s+|waiting on parts:\s*)(.+)$", re.I)
@@ -48,12 +54,23 @@ def tidy(s: str) -> str:
     return re.sub(r"\s+", " ", str(s)).strip().lower()
 
 
-def main():
-    parts = pd.read_csv(RAW / "parts.csv", dtype=str, keep_default_na=False)
+def list_names(raw_dirs: list[Path], new_only: bool = False) -> tuple[pd.DataFrame, pd.DataFrame]:
+    parts = pd.concat([pd.read_csv(d / "parts.csv", dtype=str, keep_default_na=False) for d in raw_dirs])
     known_ids = {tidy(p) for p in parts["part_id"]}
     known_names = {tidy(n) for n in parts["name"]}
+    if new_only:                                     # also hide names the alias file already covers
+        known_names |= set(load_aliases(ALIAS_FILE)["tidy"])
+    found = defaultdict(lambda: {"spellings": set(), "sources": set(), "seeds": set(), "count": 0})
+    for raw in raw_dirs:
+        _scan(raw, known_ids, known_names, found)
+    rows = [dict(tidied=t, kind=k, occurrences=r["count"], seeds="|".join(sorted(r["seeds"])),
+                 sources="|".join(sorted(r["sources"])), spellings=" / ".join(sorted(r["spellings"])))
+            for (t, k), r in found.items()]
+    return pd.DataFrame(rows).sort_values(["kind", "tidied"]).reset_index(drop=True), parts
 
-    found = defaultdict(lambda: {"spellings": set(), "sources": set(), "count": 0})
+
+def _scan(RAW, known_ids, known_names, found):
+    seed = RAW.parent.name if RAW.parent.name.startswith("seed_") else "seed_42"
 
     def consider(raw: str, source: str):
         t = tidy(raw)
@@ -68,6 +85,7 @@ def main():
         rec = found[(t, kind)]
         rec["spellings"].add(raw.strip())
         rec["sources"].add(source)
+        rec["seeds"].add(seed)
         rec["count"] += 1
 
     for f in ("shipments", "inventory_counts"):
@@ -89,11 +107,17 @@ def main():
         for m in rx.finditer(emails):
             consider(m.group(1), "supplier_emails")
 
-    rows = [dict(tidied=t, kind=k, occurrences=r["count"], sources="|".join(sorted(r["sources"])),
-                 spellings=" / ".join(sorted(r["spellings"]))) for (t, k), r in found.items()]
-    df = pd.DataFrame(rows).sort_values(["kind", "tidied"]).reset_index(drop=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dev", action="store_true", help="scan dev seeds 43-46 instead of seed 42")
+    ap.add_argument("--new-only", action="store_true", help="hide names already in the alias file")
+    args = ap.parse_args()
+    df, parts = list_names(DEV_RAW if args.dev else [RAW], new_only=args.new_only)
+    out = "unmatched_part_names_seeds_43_46.csv" if args.dev else "unmatched_part_names.csv"
     (ROOT / "reference").mkdir(exist_ok=True)
-    df.to_csv(ROOT / "reference" / "unmatched_part_names.csv", index=False)
+    df.to_csv(ROOT / "reference" / out, index=False)
     pd.set_option("display.width", 200, "display.max_colwidth", 60, "display.max_rows", 200)
     print(df.to_string())
     print("\nparts.csv names (what each alias should map to):")

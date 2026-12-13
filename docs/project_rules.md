@@ -40,6 +40,11 @@ method may use **only what was known by the end of day *d***:
 
 - Anything learned from history (supplier lateness, normal scrap level, usage rates, thresholds) is
   computed from data up to day *d* only.
+- **Orders with no usable arrival date** (`actual_date` is NULL and `arrival_flag` is set: arrived
+  "before" it was ordered, or "Received" with no date) count as **incoming** (not yet arrived) on
+  day *d* while *d* ≤ `promised_date` + 14 days. After that they are dropped from the projection and
+  put on a **buyer check** list ("confirm whether this order arrived"). The same rule applies to all
+  three methods.
 - Row-level cleaning (formats, duplicates, typos) may use the whole file. A production re-entry
   correction is assumed to have been entered on the same day as the shift.
 

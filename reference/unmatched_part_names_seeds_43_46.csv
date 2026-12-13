@@ -1,0 +1,25 @@
+tidied,kind,occurrences,seeds,sources,spellings
+bms-slave,name,6,seed_43|seed_45,production.stop_reason|shift_notes,BMS-SLAVE
+bolts m6,name,27,seed_43|seed_44,production.stop_reason|shift_notes|supplier_emails,BOLTS M6 / bolts M6
+busbar-300,name,24,seed_43|seed_44|seed_45,production.stop_reason|shift_notes|shipments.part_id|supplier_emails,BUSBAR-300
+cell mod,name,10,seed_44|seed_45,production.stop_reason|shift_notes,Cell Mod
+cell mod 24s,name,11,seed_44|seed_45,production.stop_reason|shift_notes|shipments.part_id,CELL MOD 24S
+cell module,name,11,seed_44|seed_45|seed_46,production.stop_reason|shift_notes,cell module
+cell modules,name,7,seed_44|seed_45|seed_46,production.stop_reason|shift_notes|shipments.part_id|supplier_emails,cell modules
+contactor,name,15,seed_43|seed_44|seed_45,production.stop_reason|shift_notes|supplier_emails,contactor
+coolant hose,name,4,seed_44|seed_46,supplier_emails,coolant hose
+cooling plate,name,4,seed_43|seed_45,production.stop_reason|shift_notes|shipments.part_id,cooling plate
+cur-sens,name,15,seed_44|seed_45|seed_46,production.stop_reason|shift_notes|supplier_emails,CUR-SENS
+flange bolts,name,21,seed_43|seed_44|seed_45,production.stop_reason|shift_notes|shipments.part_id|supplier_emails,FLANGE BOLTS / flange bolts
+hoses,name,3,seed_43|seed_45,production.stop_reason|shift_notes|supplier_emails,hoses
+labels,name,1,seed_43,shift_notes,labels
+lower tray,name,8,seed_45|seed_46,production.stop_reason|shift_notes|supplier_emails,LOWER TRAY / lower tray
+main contactors,name,10,seed_43|seed_44|seed_45,production.stop_reason|shift_notes|supplier_emails,main contactors
+pyro fuse,name,10,seed_43|seed_46,production.stop_reason|shift_notes,pyro fuse
+pyrofuse,name,12,seed_43|seed_44|seed_45|seed_46,production.stop_reason|shift_notes|shipments.part_id|supplier_emails,PYROFUSE / pyrofuse
+shunt sensor,name,9,seed_44|seed_46,production.stop_reason|shift_notes,SHUNT SENSOR / shunt sensor
+thermal pad,name,5,seed_44|seed_45,shipments.part_id|supplier_emails,thermal pad
+thermal pads,name,2,seed_43,supplier_emails,thermal pads
+tim pad,name,1,seed_44,supplier_emails,TIM pad
+vents,name,3,seed_44|seed_45,shift_notes,vents
+p099,unknown_part_id,4,seed_43|seed_44|seed_45|seed_46,shipments.part_id,P099

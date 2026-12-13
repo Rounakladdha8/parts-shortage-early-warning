@@ -33,3 +33,26 @@ P011	lv-harn
 P011	sense harness
 P016	m6 bolts
 P018	pressure vent
+P003	bms-slave
+P016	bolts m6
+P016	flange bolts
+P005	busbar-300
+P001	cell mod
+P001	cell mod 24s
+P001	cell module
+P001	cell modules
+P012	contactor
+P012	main contactors
+P014	coolant hose
+P014	hoses
+P006	cooling plate
+P017	cur-sens
+P017	shunt sensor
+P020	labels
+P007	lower tray
+P013	pyro fuse
+P013	pyrofuse
+P009	thermal pad
+P009	thermal pads
+P009	tim pad
+P018	vents
