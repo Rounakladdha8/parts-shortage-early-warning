@@ -41,6 +41,16 @@ def risk_as_of(con: sqlite3.Connection, asof: str, horizon: int = HORIZON_DAYS) 
     return out
 
 
+def next_delivery(open_orders: pd.DataFrame) -> pd.DataFrame:
+    """Display only: each part's earliest expected delivery among orders open at the as-of date,
+    and the quantity of all open orders expected that day. Uses expected_date from open_orders.sql
+    (an overdue order is expected tomorrow), the same dates as the plain projection."""
+    oo = open_orders.dropna(subset=["expected_date"])
+    first = oo.groupby("part_id")["expected_date"].min().rename("next_delivery_date")
+    qty = oo[oo["expected_date"] == oo["part_id"].map(first)].groupby("part_id")["qty"].sum()
+    return pd.concat([first, qty.rename("next_delivery_qty")], axis=1).reset_index()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--asof", help="YYYY-MM-DD (default: last snapshot date)")

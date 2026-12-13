@@ -20,7 +20,7 @@ import pandas as pd
 from src.pipeline import clean, extract_text
 from src.pipeline.early_warning import Context, basic_alerts, early_warning, projection_alerts
 from src.pipeline.export_tableau import as_of_dates
-from src.pipeline.risk import risk_as_of
+from src.pipeline.risk import next_delivery, risk_as_of
 
 ROOT = Path(__file__).resolve().parents[1]
 SETTINGS_DIR = ROOT / "src" / "evaluate"
@@ -154,16 +154,6 @@ class Plant:
                 return pid
         pid, _ = self.finder.find(text)
         return pid
-
-
-def next_delivery(open_orders: pd.DataFrame) -> pd.DataFrame:
-    """Display only: each part's earliest expected delivery among orders open at the as-of date,
-    and the quantity of all open orders expected that day. Uses expected_date from open_orders.sql
-    (an overdue order is expected tomorrow), the same dates as the plain projection."""
-    oo = open_orders.dropna(subset=["expected_date"])
-    first = oo.groupby("part_id")["expected_date"].min().rename("next_delivery_date")
-    qty = oo[oo["expected_date"] == oo["part_id"].map(first)].groupby("part_id")["qty"].sum()
-    return pd.concat([first, qty.rename("next_delivery_qty")], axis=1).reset_index()
 
 
 # ---------------------------------------------------------------------- question box
