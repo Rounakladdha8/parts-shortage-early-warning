@@ -92,12 +92,12 @@ def test_raw_data_does_not_leak_answers(dev):
 @pytest.mark.parametrize("seed", C.DEV_SEEDS)
 def test_plan_change_reasons_do_not_reveal_planted_changes(seed):
     """Planted and normal increases share one reason pool, so the reason text is no clue."""
-    from src.generate.scenarios import DECREASE_REASONS, INCREASE_REASONS, sample_scenarios
+    from src.generate.scenarios import DECREASE_REASONS, INCREASE_REASONS, all_possible_causes
     from src.generate.simulate import build_plan
-    scen = sample_scenarios(seed)
+    scen = all_possible_causes(seed)
     _, changes = build_plan(seed, scen, {s["scenario_id"] for s in scen})
-    planted = [c for c in changes if c["scenario_id"]]
-    normal_up = [c for c in changes if not c["scenario_id"] and c["new_units"] > c["old_units"]]
+    planted = [c for c in changes if c["scenario_id"] and c["scenario_id"].startswith("SC")]
+    normal_up = [c for c in changes if not (c["scenario_id"] or "").startswith("SC") and c["new_units"] > c["old_units"]]
     assert planted, "every seed plants plan changes"
     for c in planted + normal_up:
         assert c["reason"] in INCREASE_REASONS, c
@@ -146,11 +146,46 @@ def test_no_scenarios_means_few_stops():
     assert len({s["day"] for s in w["stops"]}) <= 5
 
 
+@pytest.mark.parametrize("seed", C.DEV_SEEDS)
+def test_large_normal_plan_increases_look_like_planted_ones(seed):
+    """3 per seed, same size and notice as planted ones; two short (2-5 days), one longer (8-15)."""
+    from src.generate.scenarios import all_possible_causes, plan_window
+    causes = all_possible_causes(seed)
+    normal = [s for s in causes if s["origin"] == "normal"]
+    assert len(normal) == 3 and all(s["type"] == "plan_change" for s in normal)
+    assert sorted(s["length_days"] for s in normal)[:2] <= [5, 5] and max(s["length_days"] for s in normal) >= 8
+    for s in normal:
+        assert 1.25 <= s["factor"] <= 1.40 and 3 <= s["notice_days"] <= 10
+    # increases never stack on top of each other
+    windows = [set(plan_window(s)) for s in causes if s["type"] == "plan_change"]
+    assert sum(len(w) for w in windows) == len(set().union(*windows))
+
+
+@pytest.mark.parametrize("seed", C.DEV_SEEDS)
+def test_every_large_increase_is_a_tested_cause(seed):
+    """No plan increase of +20% or more may escape the what-if check."""
+    from src.generate.scenarios import all_possible_causes
+    from src.generate.simulate import build_plan
+    causes = all_possible_causes(seed)
+    _, changes = build_plan(seed, causes, {s["scenario_id"] for s in causes})
+    big = [c for c in changes if c["new_units"] >= 1.2 * c["old_units"]]
+    assert big and all(c["scenario_id"] for c in big)
+
+
 @pytest.mark.parametrize("seed", C.DEV_SEEDS[1:])
 def test_other_dev_seeds_plant_working_causes(seed):
     w = build_world_with_truth(seed)
     assert len(w["events"]) > 0
-    assert sum(s["caused_stop"] for s in w["scenarios"]) >= 4
+    assert sum(s["caused_stop"] for s in w["scenarios"] if s["origin"] == "planted") >= 4
+
+
+def test_stops_from_normal_increases_are_credited_to_plan_change(dev):
+    _, w = dev
+    by_id = {s["scenario_id"]: s for s in w["scenarios"]}
+    for e in w["events"]:
+        for c in e["causes"]:
+            if c != "background" and by_id[c]["origin"] == "normal":
+                assert "plan_change" in e["cause_types"] and "normal" in e["cause_origins"]
 
 
 def test_truth_events_have_causes_and_signals(dev):

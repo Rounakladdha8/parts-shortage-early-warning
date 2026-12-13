@@ -3,6 +3,7 @@
   "scenarios": [
     {
       "scenario_id": "SC1",
+      "origin": "planted",
       "type": "late_supplier",
       "part_id": "P011",
       "delay_days": 13,
@@ -17,6 +18,7 @@
     },
     {
       "scenario_id": "SC2",
+      "origin": "planted",
       "type": "wrong_count",
       "part_id": "P002",
       "loss_fraction": 0.51,
@@ -30,6 +32,7 @@
     },
     {
       "scenario_id": "SC3",
+      "origin": "planted",
       "type": "plan_change",
       "part_id": null,
       "notice_days": 9,
@@ -43,6 +46,7 @@
     },
     {
       "scenario_id": "SC4",
+      "origin": "planted",
       "type": "late_supplier",
       "part_id": "P001",
       "delay_days": 12,
@@ -57,6 +61,7 @@
     },
     {
       "scenario_id": "SC5",
+      "origin": "planted",
       "type": "late_supplier",
       "part_id": "P011",
       "delay_days": 9,
@@ -72,6 +77,7 @@
     },
     {
       "scenario_id": "SC6",
+      "origin": "planted",
       "type": "high_scrap",
       "part_id": "P015",
       "length_days": 13,
@@ -84,6 +90,7 @@
     },
     {
       "scenario_id": "SC7",
+      "origin": "planted",
       "type": "plan_change",
       "part_id": null,
       "notice_days": 10,
@@ -97,6 +104,7 @@
     },
     {
       "scenario_id": "SC8",
+      "origin": "planted",
       "type": "wrong_count",
       "part_id": "P008",
       "loss_fraction": 0.51,
@@ -105,7 +113,49 @@
       "caused_stop": true,
       "start_date": "2026-06-11",
       "first_signal_date": "2026-06-15",
-      "loss_qty": 370
+      "loss_qty": 442
+    },
+    {
+      "scenario_id": "NP1",
+      "origin": "normal",
+      "type": "plan_change",
+      "part_id": null,
+      "notice_days": 3,
+      "length_days": 5,
+      "factor": 1.3,
+      "reason": "Holiday make-up",
+      "first_signal_source": "plan change entered",
+      "caused_stop": true,
+      "start_date": "2026-05-07",
+      "first_signal_date": "2026-05-07"
+    },
+    {
+      "scenario_id": "NP2",
+      "origin": "normal",
+      "type": "plan_change",
+      "part_id": null,
+      "notice_days": 4,
+      "length_days": 2,
+      "factor": 1.35,
+      "reason": "Model mix change",
+      "first_signal_source": "plan change entered",
+      "caused_stop": false,
+      "start_date": "2026-05-15",
+      "first_signal_date": "2026-05-15"
+    },
+    {
+      "scenario_id": "NP3",
+      "origin": "normal",
+      "type": "plan_change",
+      "part_id": null,
+      "notice_days": 10,
+      "length_days": 15,
+      "factor": 1.3,
+      "reason": "Model mix change",
+      "first_signal_source": "plan change entered",
+      "caused_stop": true,
+      "start_date": "2026-06-11",
+      "first_signal_date": "2026-06-11"
     }
   ]
 }

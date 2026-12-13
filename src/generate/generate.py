@@ -73,6 +73,7 @@ def generate(seed: int, raw_dir: Path, answers_dir: Path) -> dict:
     ev = pd.DataFrame([dict(event_id=e["event_id"], part_id=e["part_id"], first_stop_date=iso(e["first_day"]),
                             last_stop_date=iso(e["last_day"]), stop_days=e["stop_days"], stop_shifts=e["stop_shifts"],
                             lost_packs=e["lost_packs"], cause_types="|".join(e["cause_types"]),
+                            cause_origins="|".join(e["cause_origins"]),
                             scenario_ids="|".join(e["causes"]), first_signal_date=iso(e["first_signal_day"]),
                             warning_possible_days=e["warning_possible_days"]) for e in world["events"]])
     ev.to_csv(answers_dir / "true_shortage_events.csv", index=False)

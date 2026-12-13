@@ -1,218 +1,218 @@
-[N-0001] 01/05/2026 | Shift A | R. Okafor
+[N-0001] 2026-01-05 | Shift A | R. Okafor
 Ran to plan.
 
-[N-0002] 05-Jan-2026 | Shift B | M. Haddad
-No issues.
-
-[N-0003] 06-Jan-2026 | Shift A | R. Okafor
+[N-0002] 2026-01-05 | Shift B | M. Haddad
 Normal shift.
 
-[N-0004] 01/07/2026 | Shift A | R. Okafor
+[N-0003] 01/06/2026 | Shift A | R. Okafor
+Normal shift.
+
+[N-0004] 01/06/2026 | Shift B | M. Haddad
 Quiet shift, all good.
 
-[N-0005] 01/07/2026 | Shift B | M. Haddad
+[N-0005] 2026-01-07 | Shift A | R. Okafor
+Normal shift.
+
+[N-0006] 07-Jan-2026 | Shift B | M. Haddad
 Torque tool calibration, lost about 36 min.
 
-[N-0006] 08-Jan-2026 | Shift A | R. Okafor
+[N-0007] 08-Jan-2026 | Shift A | R. Okafor
 3 packs failed EOL test.
 
-[N-0007] 01/08/2026 | Shift B | M. Haddad
-Built 59 of 60.
-
-[N-0008] 09-Jan-2026 | Shift A | R. Okafor
-Ran to plan.
-
-[N-0009] 09-Jan-2026 | Shift B | M. Haddad
-Normal shift.
-
-[N-0010] 10-Jan-2026 | Shift A | R. Okafor
+[N-0008] 08-Jan-2026 | Shift B | M. Haddad
 Quiet shift, all good.
 
-[N-0011] 10-Jan-2026 | Shift B | M. Haddad
-Ran to plan.
+[N-0009] 2026-01-09 | Shift A | R. Okafor
+Quiet shift, all good.
 
-[N-0012] 01/12/2026 | Shift A | J. Lindqvist
+[N-0010] 01/09/2026 | Shift B | M. Haddad
+Normal shift.
+
+[N-0011] 10-Jan-2026 | Shift A | R. Okafor
+No issues.
+
+[N-0012] 10-Jan-2026 | Shift B | M. Haddad
+Normal shift.
+
+[N-0013] 2026-01-12 | Shift A | J. Lindqvist
 5 packs failed EOL test.
 
-[N-0013] 01/12/2026 | Shift B | T. Nguyen
+[N-0014] 01/12/2026 | Shift B | T. Nguyen
 Robot gripper fault, lost about 24 min. 3 packs failed EOL test.
 
-[N-0014] 13-Jan-2026 | Shift A | J. Lindqvist
-Quiet shift, all good.
-
-[N-0015] 01/13/2026 | Shift B | T. Nguyen
-No issues.
-
-[N-0016] 01/14/2026 | Shift A | J. Lindqvist
-No issues.
-
-[N-0017] 01/14/2026 | Shift B | T. Nguyen
-Normal shift.
-
-[N-0018] 2026-01-15 | Shift A | J. Lindqvist
+[N-0015] 13-Jan-2026 | Shift A | J. Lindqvist
 Built 60 of 60.
 
-[N-0019] 01/15/2026 | Shift B | T. Nguyen
+[N-0016] 01/13/2026 | Shift B | T. Nguyen
+Built 60 of 60.
+
+[N-0017] 14-Jan-2026 | Shift A | J. Lindqvist
+Ran to plan.
+
+[N-0018] 2026-01-14 | Shift B | T. Nguyen
+Built 60 of 60.
+
+[N-0019] 2026-01-15 | Shift A | J. Lindqvist
 Quiet shift, all good.
 
-[N-0020] 2026-01-16 | Shift A | J. Lindqvist
+[N-0020] 2026-01-15 | Shift B | T. Nguyen
+Built 58 of 60.
+
+[N-0021] 2026-01-16 | Shift A | J. Lindqvist
 3 packs failed EOL test.
 
-[N-0021] 2026-01-17 | Shift A | J. Lindqvist
+[N-0022] 2026-01-16 | Shift B | T. Nguyen
+Ran to plan.
+
+[N-0023] 17-Jan-2026 | Shift A | J. Lindqvist
+Normal shift.
+
+[N-0024] 2026-01-17 | Shift B | T. Nguyen
 Built 59 of 60.
 
-[N-0022] 2026-01-17 | Shift B | T. Nguyen
-No issues.
-
-[N-0023] 19-Jan-2026 | Shift A | M. Haddad
-No issues.
-
-[N-0024] 01/19/2026 | Shift B | R. Okafor
+[N-0025] 01/19/2026 | Shift A | M. Haddad
 Quiet shift, all good.
 
-[N-0025] 20-Jan-2026 | Shift A | M. Haddad
+[N-0026] 2026-01-19 | Shift B | R. Okafor
+Ran to plan.
+
+[N-0027] 01/20/2026 | Shift A | M. Haddad
+Normal shift.
+
+[N-0028] 2026-01-20 | Shift B | R. Okafor
 No issues.
 
-[N-0026] 2026-01-20 | Shift B | R. Okafor
-No issues.
-
-[N-0027] 2026-01-21 | Shift A | M. Haddad
+[N-0029] 01/21/2026 | Shift A | M. Haddad
 Robot gripper fault, lost about 19 min.
 
-[N-0028] 01/21/2026 | Shift B | R. Okafor
-Normal shift.
+[N-0030] 21-Jan-2026 | Shift B | R. Okafor
+Ran to plan.
 
-[N-0029] 2026-01-22 | Shift A | M. Haddad
+[N-0031] 01/22/2026 | Shift A | M. Haddad
 No issues.
 
-[N-0030] 2026-01-22 | Shift B | R. Okafor
-Built 60 of 60.
+[N-0032] 2026-01-22 | Shift B | R. Okafor
+Ran to plan.
 
-[N-0031] 2026-01-23 | Shift A | M. Haddad
-Quiet shift, all good.
+[N-0033] 2026-01-23 | Shift B | R. Okafor
+Built 59 of 60.
 
-[N-0032] 01/23/2026 | Shift B | R. Okafor
-Quiet shift, all good.
-
-[N-0033] 2026-01-24 | Shift A | M. Haddad
+[N-0034] 01/24/2026 | Shift A | M. Haddad
 Torque tool calibration, lost about 14 min.
 
-[N-0034] 2026-01-26 | Shift A | T. Nguyen
-Built 60 of 60.
-
-[N-0035] 01/26/2026 | Shift B | J. Lindqvist
-Built 60 of 60.
-
-[N-0036] 27-Jan-2026 | Shift A | T. Nguyen
+[N-0035] 24-Jan-2026 | Shift B | R. Okafor
 Normal shift.
 
-[N-0037] 01/28/2026 | Shift A | T. Nguyen
-label kit bin looked low at line side, asked WH to check.
+[N-0036] 01/26/2026 | Shift B | J. Lindqvist
+label kits bin looked low at line side, asked WH to check.
 
-[N-0038] 28-Jan-2026 | Shift B | J. Lindqvist
-Quiet shift, all good.
+[N-0037] 01/27/2026 | Shift A | T. Nguyen
+Normal shift.
 
-[N-0039] 29-Jan-2026 | Shift A | T. Nguyen
+[N-0038] 27-Jan-2026 | Shift B | J. Lindqvist
+Ran to plan.
+
+[N-0039] 01/28/2026 | Shift A | T. Nguyen
+Normal shift.
+
+[N-0040] 28-Jan-2026 | Shift B | J. Lindqvist
+Built 60 of 60.
+
+[N-0041] 29-Jan-2026 | Shift A | T. Nguyen
 Conveyor jam, lost about 23 min.
 
-[N-0040] 01/29/2026 | Shift B | J. Lindqvist
+[N-0042] 2026-01-29 | Shift B | J. Lindqvist
 Normal shift.
 
-[N-0041] 30-Jan-2026 | Shift A | T. Nguyen
+[N-0043] 2026-01-30 | Shift A | T. Nguyen
+contactors bin looked low at line side, asked WH to check.
+
+[N-0044] 30-Jan-2026 | Shift B | J. Lindqvist
 Built 59 of 60.
 
-[N-0042] 30-Jan-2026 | Shift B | J. Lindqvist
-Normal shift.
+[N-0045] 31-Jan-2026 | Shift B | J. Lindqvist
+Built 59 of 60.
 
-[N-0043] 01/31/2026 | Shift A | T. Nguyen
-Ran to plan.
-
-[N-0044] 2026-01-31 | Shift B | J. Lindqvist
-LV Sense Harness bin looked low at line side, asked WH to check.
-
-[N-0045] 02/02/2026 | Shift A | R. Okafor
-No issues.
-
-[N-0046] 2026-02-02 | Shift B | M. Haddad
-Torque tool calibration, lost about 22 min.
-
-[N-0047] 02/03/2026 | Shift A | R. Okafor
-Ran to plan.
-
-[N-0048] 03-Feb-2026 | Shift B | M. Haddad
-Built 60 of 60.
-
-[N-0049] 04-Feb-2026 | Shift A | R. Okafor
-Ran to plan.
-
-[N-0050] 04-Feb-2026 | Shift B | M. Haddad
-Built 60 of 60.
-
-[N-0051] 2026-02-05 | Shift A | R. Okafor
-3 packs failed EOL test.
-
-[N-0052] 05-Feb-2026 | Shift B | M. Haddad
-3 packs failed EOL test.
-
-[N-0053] 02/06/2026 | Shift A | R. Okafor
-Normal shift.
-
-[N-0054] 02/06/2026 | Shift B | M. Haddad
-Conveyor jam, lost about 56 min.
-
-[N-0055] 2026-02-07 | Shift A | R. Okafor
-3 packs failed EOL test.
-
-[N-0056] 07-Feb-2026 | Shift B | M. Haddad
-Ran to plan.
-
-[N-0057] 02/09/2026 | Shift B | T. Nguyen
-Robot gripper fault, lost about 30 min.
-
-[N-0058] 10-Feb-2026 | Shift A | J. Lindqvist
-Normal shift.
-
-[N-0059] 2026-02-10 | Shift B | T. Nguyen
-Ran to plan.
-
-[N-0060] 02/11/2026 | Shift A | J. Lindqvist
+[N-0046] 02-Feb-2026 | Shift A | R. Okafor
 Quiet shift, all good.
 
-[N-0061] 11-Feb-2026 | Shift B | T. Nguyen
+[N-0047] 02/02/2026 | Shift B | M. Haddad
+Torque tool calibration, lost about 22 min.
+
+[N-0048] 2026-02-03 | Shift A | R. Okafor
+Quiet shift, all good.
+
+[N-0049] 03-Feb-2026 | Shift B | M. Haddad
+Built 60 of 60.
+
+[N-0050] 04-Feb-2026 | Shift A | R. Okafor
+Normal shift.
+
+[N-0051] 2026-02-04 | Shift B | M. Haddad
+No issues.
+
+[N-0052] 05-Feb-2026 | Shift A | R. Okafor
+3 packs failed EOL test.
+
+[N-0053] 02/05/2026 | Shift B | M. Haddad
+3 packs failed EOL test.
+
+[N-0054] 06-Feb-2026 | Shift B | M. Haddad
+Conveyor jam, lost about 56 min.
+
+[N-0055] 02/07/2026 | Shift A | R. Okafor
+3 packs failed EOL test.
+
+[N-0056] 2026-02-07 | Shift B | M. Haddad
+Ran to plan.
+
+[N-0057] 09-Feb-2026 | Shift A | J. Lindqvist
+Torque tool calibration, lost about 44 min. 3 packs failed EOL test. pack lid bin looked low at line side, asked WH to check.
+
+[N-0058] 09-Feb-2026 | Shift B | T. Nguyen
+Robot gripper fault, lost about 30 min.
+
+[N-0059] 2026-02-10 | Shift A | J. Lindqvist
+Built 60 of 60.
+
+[N-0060] 02/10/2026 | Shift B | T. Nguyen
+Ran to plan.
+
+[N-0061] 2026-02-11 | Shift A | J. Lindqvist
+Quiet shift, all good.
+
+[N-0062] 2026-02-11 | Shift B | T. Nguyen
 Conveyor jam, lost about 59 min.
 
-[N-0062] 12-Feb-2026 | Shift A | J. Lindqvist
+[N-0063] 2026-02-12 | Shift B | T. Nguyen
+No issues.
+
+[N-0064] 2026-02-13 | Shift A | J. Lindqvist
 Built 60 of 60.
 
-[N-0063] 12-Feb-2026 | Shift B | T. Nguyen
-Ran to plan.
-
-[N-0064] 13-Feb-2026 | Shift A | J. Lindqvist
-HV-HARN bin looked low at line side, asked WH to check.
-
-[N-0065] 02/13/2026 | Shift B | T. Nguyen
+[N-0065] 13-Feb-2026 | Shift B | T. Nguyen
 Conveyor jam, lost about 19 min.
 
-[N-0066] 2026-02-14 | Shift A | J. Lindqvist
-Conveyor jam, lost about 33 min. Material handler could not find a pallet of master BMS board in the warehouse. System still shows stock.
+[N-0066] 2026-02-14 | Shift B | T. Nguyen
+Ran to plan.
 
-[N-0067] 2026-02-14 | Shift B | T. Nguyen
-Current Sensor bin looked low at line side, asked WH to check.
+[N-0067] 16-Feb-2026 | Shift A | M. Haddad
+Built 58 of 60.
 
-[N-0068] 2026-02-16 | Shift A | M. Haddad
-Normal shift.
+[N-0068] 16-Feb-2026 | Shift B | R. Okafor
+Quiet shift, all good.
 
-[N-0069] 02/16/2026 | Shift B | R. Okafor
-Built 59 of 60.
+[N-0069] 2026-02-17 | Shift A | M. Haddad
+EOL tester down, lost about 33 min.
 
-[N-0070] 02/18/2026 | Shift A | M. Haddad
-Built 60 of 60.
+[N-0070] 02/17/2026 | Shift B | R. Okafor
+No issues.
 
 [N-0071] 02/18/2026 | Shift B | R. Okafor
-Normal shift.
+Built 60 of 60.
 
-[N-0072] 02/19/2026 | Shift A | M. Haddad
-Ran to plan.
+[N-0072] 2026-02-19 | Shift A | M. Haddad
+Built 60 of 60.
 
 [N-0073] 02/19/2026 | Shift B | R. Okafor
 Built 60 of 60.
@@ -220,611 +220,629 @@ Built 60 of 60.
 [N-0074] 02/20/2026 | Shift A | M. Haddad
 Ran to plan.
 
-[N-0075] 2026-02-20 | Shift B | R. Okafor
-Built 59 of 60.
+[N-0075] 20-Feb-2026 | Shift B | R. Okafor
+Ran to plan.
 
-[N-0076] 21-Feb-2026 | Shift A | M. Haddad
+[N-0076] 2026-02-21 | Shift A | M. Haddad
 Line down ~392 min waiting on sense harness. Conveyor jam, lost about 18 min.
 
-[N-0077] 21-Feb-2026 | Shift B | R. Okafor
-Ran out of LV harness, lost 480 min.
+[N-0077] 02/21/2026 | Shift B | R. Okafor
+Line down ~480 min waiting on sense harness.
 
 [N-0078] 02/23/2026 | Shift A | T. Nguyen
-Ran out of LV harness, lost 480 min.
+No LV Sense Harness at line side, stopped.
 
 [N-0079] 02/23/2026 | Shift B | J. Lindqvist
-Ran out of LV-HARN, lost 480 min.
-
-[N-0080] 24-Feb-2026 | Shift A | T. Nguyen
-Line down ~480 min waiting on LV harness.
-
-[N-0081] 2026-02-24 | Shift B | J. Lindqvist
-Line down ~480 min waiting on LV-HARN.
-
-[N-0082] 25-Feb-2026 | Shift B | J. Lindqvist
-Ran out of sense harness, lost 480 min.
-
-[N-0083] 2026-02-26 | Shift A | T. Nguyen
-Line down ~480 min waiting on LV harness.
-
-[N-0084] 26-Feb-2026 | Shift B | J. Lindqvist
-Ran out of LV Sense Harness, lost 480 min.
-
-[N-0085] 27-Feb-2026 | Shift A | T. Nguyen
-Ran out of LV harness, lost 480 min.
-
-[N-0086] 27-Feb-2026 | Shift B | J. Lindqvist
-Ran out of LV harness, lost 480 min.
-
-[N-0087] 28-Feb-2026 | Shift A | T. Nguyen
-Ran out of sense harness, lost 480 min.
-
-[N-0088] 02/28/2026 | Shift B | J. Lindqvist
-Line down ~480 min waiting on LV harness.
-
-[N-0089] 02-Mar-2026 | Shift B | M. Haddad
-Line down ~480 min waiting on LV-HARN.
-
-[N-0090] 2026-03-03 | Shift A | R. Okafor
-Ran to plan.
-
-[N-0091] 03-Mar-2026 | Shift B | M. Haddad
-No issues.
-
-[N-0092] 04-Mar-2026 | Shift A | R. Okafor
-No issues.
-
-[N-0093] 05-Mar-2026 | Shift A | R. Okafor
-Quiet shift, all good.
-
-[N-0094] 03/06/2026 | Shift B | M. Haddad
-Quiet shift, all good.
-
-[N-0095] 2026-03-07 | Shift A | R. Okafor
-Normal shift.
-
-[N-0096] 2026-03-07 | Shift B | M. Haddad
-Built 58 of 60.
-
-[N-0097] 03/09/2026 | Shift A | J. Lindqvist
-LV Sense Harness bin looked low at line side, asked WH to check.
-
-[N-0098] 03/09/2026 | Shift B | T. Nguyen
-Ran to plan.
-
-[N-0099] 10-Mar-2026 | Shift A | J. Lindqvist
-Built 59 of 60.
-
-[N-0100] 10-Mar-2026 | Shift B | T. Nguyen
-Quiet shift, all good.
-
-[N-0101] 03/11/2026 | Shift A | J. Lindqvist
-Normal shift.
-
-[N-0102] 11-Mar-2026 | Shift B | T. Nguyen
-Ran to plan.
-
-[N-0103] 2026-03-12 | Shift A | J. Lindqvist
-Normal shift.
-
-[N-0104] 2026-03-12 | Shift B | T. Nguyen
-Quiet shift, all good.
-
-[N-0105] 13-Mar-2026 | Shift B | T. Nguyen
-Ran to plan.
-
-[N-0106] 14-Mar-2026 | Shift A | J. Lindqvist
-Cell Mod bin looked low at line side, asked WH to check.
-
-[N-0107] 03/14/2026 | Shift B | T. Nguyen
-Torque tool calibration, lost about 33 min.
-
-[N-0108] 03/16/2026 | Shift A | M. Haddad
-Ran to plan.
-
-[N-0109] 17-Mar-2026 | Shift A | M. Haddad
-Ran out of LV Sense Harness, lost 480 min.
-
-[N-0110] 18-Mar-2026 | Shift A | M. Haddad
-No issues.
-
-[N-0111] 18-Mar-2026 | Shift B | R. Okafor
-Quiet shift, all good.
-
-[N-0112] 03/19/2026 | Shift A | M. Haddad
-3 packs failed EOL test.
-
-[N-0113] 03/19/2026 | Shift B | R. Okafor
-Quiet shift, all good.
-
-[N-0114] 2026-03-20 | Shift A | M. Haddad
-Robot gripper fault, lost about 56 min.
-
-[N-0115] 03/20/2026 | Shift B | R. Okafor
-Line down ~342 min waiting on busbar 300. Weld cell fault, lost about 43 min.
-
-[N-0116] 21-Mar-2026 | Shift A | M. Haddad
-Conveyor jam, lost about 30 min.
-
-[N-0117] 21-Mar-2026 | Shift B | R. Okafor
-Quiet shift, all good.
-
-[N-0118] 2026-03-23 | Shift A | T. Nguyen
-3 packs failed EOL test.
-
-[N-0119] 2026-03-24 | Shift A | T. Nguyen
-4 packs failed EOL test.
-
-[N-0120] 2026-03-24 | Shift B | J. Lindqvist
-Quiet shift, all good.
-
-[N-0121] 2026-03-25 | Shift A | T. Nguyen
-No issues.
-
-[N-0122] 2026-03-25 | Shift B | J. Lindqvist
-Quiet shift, all good.
-
-[N-0123] 2026-03-26 | Shift A | T. Nguyen
-Ran out of BMS-MASTER, lost 176 min.
-
-[N-0124] 03/26/2026 | Shift B | J. Lindqvist
-Line down ~480 min waiting on BMS-MASTER.
-
-[N-0125] 03/27/2026 | Shift A | T. Nguyen
-Line down ~480 min waiting on BMS Master Board.
-
-[N-0126] 27-Mar-2026 | Shift B | J. Lindqvist
-Line down ~480 min waiting on BMS Master Board.
-
-[N-0127] 03/28/2026 | Shift A | T. Nguyen
-Ran out of master BMS board, lost 480 min.
-
-[N-0128] 03/28/2026 | Shift B | J. Lindqvist
-Ran out of BMS master, lost 480 min.
-
-[N-0129] 30-Mar-2026 | Shift A | R. Okafor
-No master BMS board at line side, stopped. EOL tester down, lost about 20 min.
-
-[N-0130] 03/30/2026 | Shift B | M. Haddad
-No BMS Master Board at line side, stopped.
-
-[N-0131] 03/31/2026 | Shift A | R. Okafor
-No BMS Master Board at line side, stopped.
-
-[N-0132] 03/31/2026 | Shift B | M. Haddad
-Line down ~472 min waiting on BMS master. EOL tester down, lost about 10 min.
-
-[N-0133] 01-Apr-2026 | Shift A | R. Okafor
-No BMS Master Board at line side, stopped.
-
-[N-0134] 04/01/2026 | Shift B | M. Haddad
-No BMS Master Board at line side, stopped.
-
-[N-0135] 02-Apr-2026 | Shift A | R. Okafor
-Quiet shift, all good.
-
-[N-0136] 2026-04-02 | Shift B | M. Haddad
-No issues.
-
-[N-0137] 2026-04-03 | Shift A | R. Okafor
-Weld cell fault, lost about 44 min.
-
-[N-0138] 04-Apr-2026 | Shift A | R. Okafor
-EOL tester down, lost about 40 min.
-
-[N-0139] 04-Apr-2026 | Shift B | M. Haddad
-No issues.
-
-[N-0140] 06-Apr-2026 | Shift A | J. Lindqvist
-Built 59 of 60.
-
-[N-0141] 06-Apr-2026 | Shift B | T. Nguyen
-No issues.
-
-[N-0142] 04/07/2026 | Shift A | J. Lindqvist
-Built 58 of 60.
-
-[N-0143] 07-Apr-2026 | Shift B | T. Nguyen
-Robot gripper fault, lost about 13 min.
-
-[N-0144] 04/08/2026 | Shift A | J. Lindqvist
-Quiet shift, all good.
-
-[N-0145] 2026-04-08 | Shift B | T. Nguyen
-Quiet shift, all good.
-
-[N-0146] 09-Apr-2026 | Shift A | J. Lindqvist
-Normal shift.
-
-[N-0147] 2026-04-10 | Shift A | J. Lindqvist
-Cool Plate Al bin looked low at line side, asked WH to check.
-
-[N-0148] 10-Apr-2026 | Shift B | T. Nguyen
-Normal shift.
-
-[N-0149] 04/11/2026 | Shift A | J. Lindqvist
-Quiet shift, all good.
-
-[N-0150] 2026-04-11 | Shift B | T. Nguyen
-Normal shift.
-
-[N-0151] 13-Apr-2026 | Shift A | M. Haddad
-Robot gripper fault, lost about 45 min.
-
-[N-0152] 2026-04-13 | Shift B | R. Okafor
-Ran to plan.
-
-[N-0153] 04/14/2026 | Shift A | M. Haddad
-Built 60 of 60.
-
-[N-0154] 04/14/2026 | Shift B | R. Okafor
-Normal shift.
-
-[N-0155] 15-Apr-2026 | Shift A | M. Haddad
-slave boards bin looked low at line side, asked WH to check.
-
-[N-0156] 04/15/2026 | Shift B | R. Okafor
-No HV connector at line side, stopped.
-
-[N-0157] 16-Apr-2026 | Shift A | M. Haddad
-Quiet shift, all good.
-
-[N-0158] 04/16/2026 | Shift B | R. Okafor
-No issues.
-
-[N-0159] 2026-04-17 | Shift A | M. Haddad
-Quiet shift, all good.
-
-[N-0160] 17-Apr-2026 | Shift B | R. Okafor
-Quiet shift, all good.
-
-[N-0161] 18-Apr-2026 | Shift A | M. Haddad
-Conveyor jam, lost about 12 min.
-
-[N-0162] 18-Apr-2026 | Shift B | R. Okafor
-Ran out of HV-HARN, lost 48 min.
-
-[N-0163] 04/20/2026 | Shift A | T. Nguyen
-Conveyor jam, lost about 31 min.
-
-[N-0164] 2026-04-20 | Shift B | J. Lindqvist
-Ran to plan.
-
-[N-0165] 21-Apr-2026 | Shift A | T. Nguyen
-Built 59 of 60.
-
-[N-0166] 22-Apr-2026 | Shift A | T. Nguyen
-Normal shift.
-
-[N-0167] 22-Apr-2026 | Shift B | J. Lindqvist
-Weld cell fault, lost about 28 min.
-
-[N-0168] 23-Apr-2026 | Shift A | T. Nguyen
-Torque tool calibration, lost about 32 min.
-
-[N-0169] 2026-04-23 | Shift B | J. Lindqvist
-Quiet shift, all good.
-
-[N-0170] 04/24/2026 | Shift A | T. Nguyen
-Quiet shift, all good.
-
-[N-0171] 2026-04-24 | Shift B | J. Lindqvist
-EOL tester down, lost about 15 min.
-
-[N-0172] 2026-04-25 | Shift A | T. Nguyen
-Quiet shift, all good.
-
-[N-0173] 04/25/2026 | Shift B | J. Lindqvist
-No issues.
-
-[N-0174] 04/27/2026 | Shift A | R. Okafor
-Robot gripper fault, lost about 56 min. Scrapping a lot of gaskets at the station (~36), cracked on install.
-
-[N-0175] 27-Apr-2026 | Shift B | M. Haddad
-Scrapping a lot of pack seal at the station (~28), cracked on install. 4 packs failed EOL test.
-
-[N-0176] 2026-04-28 | Shift A | R. Okafor
-Scrapping a lot of Pack Gasket at the station (~31), cracked on install. 3 packs failed EOL test.
-
-[N-0177] 2026-04-28 | Shift B | M. Haddad
-Scrapping a lot of gaskets at the station (~33), damaged in handling. 8 packs failed EOL test.
-
-[N-0178] 2026-04-29 | Shift A | R. Okafor
-No LV harness at line side, stopped. Scrapping a lot of gasket at the station (~23), damaged in handling. 3 packs failed EOL test.
-
-[N-0179] 2026-04-29 | Shift B | M. Haddad
-No sense harness at line side, stopped.
-
-[N-0180] 30-Apr-2026 | Shift A | R. Okafor
-Line down ~480 min waiting on LV-HARN.
-
-[N-0181] 2026-04-30 | Shift B | M. Haddad
-Line down ~480 min waiting on sense harness.
-
-[N-0182] 05/01/2026 | Shift A | R. Okafor
-Line down ~480 min waiting on sense harness.
-
-[N-0183] 01-May-2026 | Shift B | M. Haddad
-Ran out of sense harness, lost 440 min. EOL tester down, lost about 41 min.
-
-[N-0184] 05/02/2026 | Shift A | R. Okafor
-Ran out of LV Sense Harness, lost 480 min. Current Sensor bin looked low at line side, asked WH to check.
-
-[N-0185] 02-May-2026 | Shift B | M. Haddad
 Line down ~480 min waiting on LV Sense Harness.
 
-[N-0186] 04-May-2026 | Shift A | J. Lindqvist
-Robot gripper fault, lost about 46 min. Scrapping a lot of pack seal at the station (~34), cracked on install. 4 packs failed EOL test.
+[N-0080] 24-Feb-2026 | Shift A | T. Nguyen
+Line down ~480 min waiting on LV Sense Harness.
 
-[N-0187] 04-May-2026 | Shift B | T. Nguyen
-Weld cell fault, lost about 39 min. Scrapping a lot of gasket at the station (~34), bent tabs. 5 packs failed EOL test.
+[N-0081] 2026-02-24 | Shift B | J. Lindqvist
+No LV Sense Harness at line side, stopped.
 
-[N-0188] 05/05/2026 | Shift B | T. Nguyen
-Scrapping a lot of gaskets at the station (~32), cracked on install.
+[N-0082] 02/25/2026 | Shift A | T. Nguyen
+No LV Sense Harness at line side, stopped.
 
-[N-0189] 06-May-2026 | Shift A | J. Lindqvist
-Scrapping a lot of gasket at the station (~36), out of tolerance. 3 packs failed EOL test.
+[N-0083] 25-Feb-2026 | Shift B | J. Lindqvist
+Line down ~480 min waiting on LV harness.
 
-[N-0190] 2026-05-06 | Shift B | T. Nguyen
-Scrapping a lot of gasket at the station (~39), bent tabs.
+[N-0084] 02/26/2026 | Shift A | T. Nguyen
+Ran out of LV Sense Harness, lost 480 min.
 
-[N-0191] 05/07/2026 | Shift A | J. Lindqvist
-Scrapping a lot of gasket at the station (~36), cracked on install.
+[N-0085] 02/26/2026 | Shift B | J. Lindqvist
+No LV harness at line side, stopped.
 
-[N-0192] 07-May-2026 | Shift B | T. Nguyen
-Scrapping a lot of pack seal at the station (~41), cracked on install. 3 packs failed EOL test.
+[N-0086] 27-Feb-2026 | Shift A | T. Nguyen
+Line down ~480 min waiting on LV Sense Harness.
 
-[N-0193] 08-May-2026 | Shift A | J. Lindqvist
-Scrapping a lot of Pack Gasket at the station (~32), bent tabs. 5 packs failed EOL test.
+[N-0087] 02/27/2026 | Shift B | J. Lindqvist
+No LV harness at line side, stopped.
 
-[N-0194] 05/08/2026 | Shift B | T. Nguyen
-Robot gripper fault, lost about 44 min. Scrapping a lot of gasket at the station (~35), out of tolerance. 6 packs failed EOL test.
+[N-0088] 28-Feb-2026 | Shift A | T. Nguyen
+Line down ~480 min waiting on LV-HARN.
 
-[N-0195] 05/09/2026 | Shift A | J. Lindqvist
+[N-0089] 2026-02-28 | Shift B | J. Lindqvist
+No sense harness at line side, stopped.
+
+[N-0090] 02-Mar-2026 | Shift A | R. Okafor
+Ran out of LV harness, lost 480 min.
+
+[N-0091] 02-Mar-2026 | Shift B | M. Haddad
+No LV Sense Harness at line side, stopped.
+
+[N-0092] 03-Mar-2026 | Shift A | R. Okafor
 Normal shift.
 
-[N-0196] 2026-05-09 | Shift B | T. Nguyen
+[N-0093] 04-Mar-2026 | Shift B | M. Haddad
+No issues.
+
+[N-0094] 03/05/2026 | Shift A | R. Okafor
+No issues.
+
+[N-0095] 03/05/2026 | Shift B | M. Haddad
+No issues.
+
+[N-0096] 03/06/2026 | Shift A | R. Okafor
+Scheduler says plan goes up to ~163/day from Mar 14. BMS master bin looked low at line side, asked WH to check.
+
+[N-0097] 03/06/2026 | Shift B | M. Haddad
+No issues.
+
+[N-0098] 07-Mar-2026 | Shift A | R. Okafor
+Quiet shift, all good.
+
+[N-0099] 03/07/2026 | Shift B | M. Haddad
+Quiet shift, all good.
+
+[N-0100] 03/09/2026 | Shift A | J. Lindqvist
 Normal shift.
 
-[N-0197] 05/11/2026 | Shift A | M. Haddad
-Weld cell fault, lost about 46 min.
+[N-0101] 2026-03-09 | Shift B | T. Nguyen
+Normal shift.
 
-[N-0198] 2026-05-11 | Shift B | R. Okafor
-Ran to plan.
+[N-0102] 2026-03-10 | Shift A | J. Lindqvist
+Quiet shift, all good.
 
-[N-0199] 05/12/2026 | Shift A | M. Haddad
+[N-0103] 03/10/2026 | Shift B | T. Nguyen
 Built 59 of 60.
 
-[N-0200] 05/12/2026 | Shift B | R. Okafor
+[N-0104] 2026-03-11 | Shift A | J. Lindqvist
+Ran to plan.
+
+[N-0105] 11-Mar-2026 | Shift B | T. Nguyen
+HV Connector bin looked low at line side, asked WH to check.
+
+[N-0106] 2026-03-12 | Shift A | J. Lindqvist
 Normal shift.
 
-[N-0201] 05/13/2026 | Shift A | M. Haddad
+[N-0107] 03/12/2026 | Shift B | T. Nguyen
 Ran to plan.
 
-[N-0202] 2026-05-13 | Shift B | R. Okafor
-No issues.
-
-[N-0203] 14-May-2026 | Shift A | M. Haddad
-Normal shift.
-
-[N-0204] 05/14/2026 | Shift B | R. Okafor
-Normal shift.
-
-[N-0205] 2026-05-15 | Shift A | M. Haddad
-3 packs failed EOL test.
-
-[N-0206] 05/16/2026 | Shift A | M. Haddad
-Ran to plan.
-
-[N-0207] 16-May-2026 | Shift B | R. Okafor
-Ran to plan.
-
-[N-0208] 05/18/2026 | Shift A | T. Nguyen
-Ran to plan.
-
-[N-0209] 2026-05-18 | Shift B | J. Lindqvist
-Weld cell fault, lost about 36 min.
-
-[N-0210] 05/19/2026 | Shift A | T. Nguyen
-Normal shift.
-
-[N-0211] 19-May-2026 | Shift B | J. Lindqvist
-3 packs failed EOL test.
-
-[N-0212] 05/20/2026 | Shift A | T. Nguyen
-No Copper Busbar 150mm at line side, stopped.
-
-[N-0213] 20-May-2026 | Shift B | J. Lindqvist
-No Busbar Cu 150 at line side, stopped. Conveyor jam, lost about 55 min.
-
-[N-0214] 2026-05-21 | Shift A | T. Nguyen
-No busbar 150 at line side, stopped.
-
-[N-0215] 21-May-2026 | Shift B | J. Lindqvist
-Line down ~480 min waiting on busbar 150.
-
-[N-0216] 22-May-2026 | Shift A | T. Nguyen
-Ran out of Busbar Cu 150, lost 480 min.
-
-[N-0217] 05/22/2026 | Shift B | J. Lindqvist
-Line down ~480 min waiting on BUSBAR-150.
-
-[N-0218] 05/23/2026 | Shift A | T. Nguyen
-Ran out of Busbar Cu 150, lost 480 min.
-
-[N-0219] 2026-05-25 | Shift A | R. Okafor
-3 packs failed EOL test.
-
-[N-0220] 2026-05-26 | Shift A | R. Okafor
-4 packs failed EOL test.
-
-[N-0221] 05/26/2026 | Shift B | M. Haddad
-Ran to plan.
-
-[N-0222] 05/27/2026 | Shift A | R. Okafor
-Normal shift.
-
-[N-0223] 05/27/2026 | Shift B | M. Haddad
-Ran to plan.
-
-[N-0224] 05/28/2026 | Shift A | R. Okafor
-3 packs failed EOL test.
-
-[N-0225] 05/28/2026 | Shift B | M. Haddad
-Built 80 of 80.
-
-[N-0226] 05/29/2026 | Shift A | R. Okafor
-No issues.
-
-[N-0227] 2026-05-29 | Shift B | M. Haddad
-Normal shift.
-
-[N-0228] 05/30/2026 | Shift A | R. Okafor
-Built 78 of 80.
-
-[N-0229] 05/30/2026 | Shift B | M. Haddad
-Quiet shift, all good.
-
-[N-0230] 2026-06-01 | Shift A | J. Lindqvist
-Weld cell fault, lost about 14 min.
-
-[N-0231] 06/01/2026 | Shift B | T. Nguyen
-No issues.
-
-[N-0232] 06/02/2026 | Shift B | T. Nguyen
-Line down ~480 min waiting on master BMS board.
-
-[N-0233] 03-Jun-2026 | Shift B | T. Nguyen
-Line down ~480 min waiting on master BMS board.
-
-[N-0234] 06/04/2026 | Shift A | J. Lindqvist
-Built 80 of 80.
-
-[N-0235] 05-Jun-2026 | Shift A | J. Lindqvist
-No issues.
-
-[N-0236] 05-Jun-2026 | Shift B | T. Nguyen
-Ran to plan.
-
-[N-0237] 2026-06-06 | Shift A | J. Lindqvist
-Built 79 of 80.
-
-[N-0238] 2026-06-06 | Shift B | T. Nguyen
-4 packs failed EOL test.
-
-[N-0239] 2026-06-08 | Shift A | M. Haddad
-Quiet shift, all good.
-
-[N-0240] 06/08/2026 | Shift B | R. Okafor
-Built 79 of 80.
-
-[N-0241] 09-Jun-2026 | Shift B | R. Okafor
-Torque tool calibration, lost about 20 min.
-
-[N-0242] 06/10/2026 | Shift A | M. Haddad
-No issues.
-
-[N-0243] 06/10/2026 | Shift B | R. Okafor
-Conveyor jam, lost about 29 min.
-
-[N-0244] 2026-06-11 | Shift A | M. Haddad
+[N-0108] 03/13/2026 | Shift B | T. Nguyen
 Built 59 of 60.
 
-[N-0245] 11-Jun-2026 | Shift B | R. Okafor
-Ran out of cell modules, lost 272 min. 3 packs failed EOL test.
-
-[N-0246] 06/12/2026 | Shift A | M. Haddad
-Weld cell fault, lost about 34 min.
-
-[N-0247] 12-Jun-2026 | Shift B | R. Okafor
-Normal shift.
-
-[N-0248] 13-Jun-2026 | Shift A | M. Haddad
+[N-0109] 2026-03-14 | Shift A | J. Lindqvist
 Ran to plan.
 
-[N-0249] 13-Jun-2026 | Shift B | R. Okafor
-Ran to plan.
+[N-0110] 14-Mar-2026 | Shift B | T. Nguyen
+Torque tool calibration, lost about 33 min.
 
-[N-0250] 15-Jun-2026 | Shift A | T. Nguyen
-Ran out of Enclosure Lid, lost 216 min.
-
-[N-0251] 2026-06-15 | Shift B | J. Lindqvist
-Line down ~480 min waiting on lid.
-
-[N-0252] 06/16/2026 | Shift A | T. Nguyen
-Line down ~480 min waiting on pack lid. coolant hose bin looked low at line side, asked WH to check.
-
-[N-0253] 16-Jun-2026 | Shift B | J. Lindqvist
-Ran out of lid, lost 480 min.
-
-[N-0254] 06/17/2026 | Shift A | T. Nguyen
-Ran out of pack lid, lost 480 min.
-
-[N-0255] 17-Jun-2026 | Shift B | J. Lindqvist
-No ENCL LID at line side, stopped. Robot gripper fault, lost about 49 min.
-
-[N-0256] 18-Jun-2026 | Shift A | T. Nguyen
+[N-0111] 16-Mar-2026 | Shift A | M. Haddad
 Quiet shift, all good.
 
-[N-0257] 06/18/2026 | Shift B | J. Lindqvist
-Weld cell fault, lost about 53 min.
+[N-0112] 16-Mar-2026 | Shift B | R. Okafor
+Ran out of LV Sense Harness, lost 101 min. EOL tester down, lost about 18 min.
 
-[N-0258] 2026-06-19 | Shift A | T. Nguyen
-Normal shift.
+[N-0113] 17-Mar-2026 | Shift A | M. Haddad
+No LV-HARN at line side, stopped.
 
-[N-0259] 2026-06-19 | Shift B | J. Lindqvist
-Ran to plan.
+[N-0114] 17-Mar-2026 | Shift B | R. Okafor
+No sense harness at line side, stopped.
 
-[N-0260] 20-Jun-2026 | Shift B | J. Lindqvist
-Quiet shift, all good.
-
-[N-0261] 06/22/2026 | Shift A | R. Okafor
-Weld cell fault, lost about 38 min. labels bin looked low at line side, asked WH to check.
-
-[N-0262] 2026-06-22 | Shift B | M. Haddad
-3 packs failed EOL test.
-
-[N-0263] 2026-06-24 | Shift A | R. Okafor
-Weld cell fault, lost about 50 min.
-
-[N-0264] 24-Jun-2026 | Shift B | M. Haddad
-Ran to plan.
-
-[N-0265] 06/25/2026 | Shift A | R. Okafor
-Quiet shift, all good.
-
-[N-0266] 06/25/2026 | Shift B | M. Haddad
-Quiet shift, all good.
-
-[N-0267] 06/26/2026 | Shift B | M. Haddad
-Ran to plan.
-
-[N-0268] 27-Jun-2026 | Shift A | R. Okafor
-Cool Plate Al bin looked low at line side, asked WH to check.
-
-[N-0269] 27-Jun-2026 | Shift B | M. Haddad
-EOL tester down, lost about 24 min.
-
-[N-0270] 2026-06-29 | Shift A | J. Lindqvist
-Built 58 of 60.
-
-[N-0271] 29-Jun-2026 | Shift B | T. Nguyen
-Normal shift.
-
-[N-0272] 30-Jun-2026 | Shift A | J. Lindqvist
-Quiet shift, all good.
-
-[N-0273] 2026-06-30 | Shift B | T. Nguyen
-Normal shift.
-
-[N-0274] 2026-07-01 | Shift B | T. Nguyen
+[N-0115] 2026-03-18 | Shift A | M. Haddad
 No issues.
 
-[N-0275] 2026-07-02 | Shift A | J. Lindqvist
+[N-0116] 18-Mar-2026 | Shift B | R. Okafor
+Ran to plan.
+
+[N-0117] 19-Mar-2026 | Shift A | M. Haddad
+3 packs failed EOL test.
+
+[N-0118] 2026-03-19 | Shift B | R. Okafor
+No issues.
+
+[N-0119] 2026-03-20 | Shift A | M. Haddad
 Robot gripper fault, lost about 56 min.
 
-[N-0276] 07/02/2026 | Shift B | T. Nguyen
+[N-0120] 2026-03-20 | Shift B | R. Okafor
+No busbar 300 at line side, stopped. Weld cell fault, lost about 43 min.
+
+[N-0121] 2026-03-21 | Shift A | M. Haddad
+Conveyor jam, lost about 30 min.
+
+[N-0122] 2026-03-23 | Shift A | T. Nguyen
+3 packs failed EOL test.
+
+[N-0123] 03/23/2026 | Shift B | J. Lindqvist
+Robot gripper fault, lost about 55 min.
+
+[N-0124] 2026-03-24 | Shift A | T. Nguyen
+4 packs failed EOL test. ENCL TRAY bin looked low at line side, asked WH to check.
+
+[N-0125] 24-Mar-2026 | Shift B | J. Lindqvist
+Ran to plan.
+
+[N-0126] 2026-03-25 | Shift A | T. Nguyen
+No issues.
+
+[N-0127] 03/25/2026 | Shift B | J. Lindqvist
+Quiet shift, all good.
+
+[N-0128] 2026-03-26 | Shift A | T. Nguyen
+Line down ~176 min waiting on BMS master.
+
+[N-0129] 03/26/2026 | Shift B | J. Lindqvist
+No master BMS board at line side, stopped.
+
+[N-0130] 03/27/2026 | Shift A | T. Nguyen
+Ran out of BMS Master Board, lost 480 min.
+
+[N-0131] 03/27/2026 | Shift B | J. Lindqvist
+Ran out of BMS master, lost 480 min.
+
+[N-0132] 03/28/2026 | Shift A | T. Nguyen
+Ran out of BMS-MASTER, lost 480 min.
+
+[N-0133] 30-Mar-2026 | Shift A | R. Okafor
+Line down ~464 min waiting on master BMS board. EOL tester down, lost about 20 min.
+
+[N-0134] 03/30/2026 | Shift B | M. Haddad
+No master BMS board at line side, stopped.
+
+[N-0135] 31-Mar-2026 | Shift A | R. Okafor
+No BMS-MASTER at line side, stopped.
+
+[N-0136] 2026-03-31 | Shift B | M. Haddad
+Line down ~472 min waiting on BMS master. EOL tester down, lost about 10 min.
+
+[N-0137] 01-Apr-2026 | Shift A | R. Okafor
+No BMS master at line side, stopped.
+
+[N-0138] 04/01/2026 | Shift B | M. Haddad
+No BMS Master Board at line side, stopped.
+
+[N-0139] 04/02/2026 | Shift A | R. Okafor
+Built 60 of 60.
+
+[N-0140] 02-Apr-2026 | Shift B | M. Haddad
+Quiet shift, all good.
+
+[N-0141] 03-Apr-2026 | Shift A | R. Okafor
+Weld cell fault, lost about 44 min.
+
+[N-0142] 03-Apr-2026 | Shift B | M. Haddad
+Built 59 of 60.
+
+[N-0143] 04-Apr-2026 | Shift A | R. Okafor
+EOL tester down, lost about 40 min.
+
+[N-0144] 04-Apr-2026 | Shift B | M. Haddad
+Built 60 of 60.
+
+[N-0145] 2026-04-06 | Shift A | J. Lindqvist
+Built 59 of 60.
+
+[N-0146] 2026-04-06 | Shift B | T. Nguyen
+Cool Plate Al bin looked low at line side, asked WH to check.
+
+[N-0147] 07-Apr-2026 | Shift A | J. Lindqvist
+Normal shift.
+
+[N-0148] 07-Apr-2026 | Shift B | T. Nguyen
+Robot gripper fault, lost about 13 min.
+
+[N-0149] 08-Apr-2026 | Shift A | J. Lindqvist
+Ran to plan.
+
+[N-0150] 04/08/2026 | Shift B | T. Nguyen
+Ran to plan.
+
+[N-0151] 2026-04-09 | Shift A | J. Lindqvist
+Ran to plan.
+
+[N-0152] 04/09/2026 | Shift B | T. Nguyen
+Built 58 of 60.
+
+[N-0153] 04/10/2026 | Shift A | J. Lindqvist
+Normal shift.
+
+[N-0154] 10-Apr-2026 | Shift B | T. Nguyen
+slave boards bin looked low at line side, asked WH to check.
+
+[N-0155] 11-Apr-2026 | Shift A | J. Lindqvist
+Built 59 of 60.
+
+[N-0156] 11-Apr-2026 | Shift B | T. Nguyen
+No issues.
+
+[N-0157] 2026-04-13 | Shift A | M. Haddad
+Robot gripper fault, lost about 45 min.
+
+[N-0158] 2026-04-13 | Shift B | R. Okafor
+Normal shift.
+
+[N-0159] 14-Apr-2026 | Shift B | R. Okafor
+Normal shift.
+
+[N-0160] 2026-04-15 | Shift A | M. Haddad
+Quiet shift, all good.
+
+[N-0161] 2026-04-15 | Shift B | R. Okafor
+No HV plug at line side, stopped.
+
+[N-0162] 04/16/2026 | Shift A | M. Haddad
+Normal shift.
+
+[N-0163] 2026-04-16 | Shift B | R. Okafor
+Ran to plan.
+
+[N-0164] 17-Apr-2026 | Shift A | M. Haddad
+Built 59 of 60.
+
+[N-0165] 04/18/2026 | Shift A | M. Haddad
+Conveyor jam, lost about 12 min.
+
+[N-0166] 04/18/2026 | Shift B | R. Okafor
+No high voltage harness at line side, stopped.
+
+[N-0167] 2026-04-20 | Shift A | T. Nguyen
+Conveyor jam, lost about 31 min.
+
+[N-0168] 04/20/2026 | Shift B | J. Lindqvist
+Normal shift.
+
+[N-0169] 2026-04-21 | Shift A | T. Nguyen
+Quiet shift, all good.
+
+[N-0170] 21-Apr-2026 | Shift B | J. Lindqvist
+EOL tester down, lost about 41 min.
+
+[N-0171] 2026-04-22 | Shift A | T. Nguyen
+Normal shift.
+
+[N-0172] 04/22/2026 | Shift B | J. Lindqvist
+Weld cell fault, lost about 28 min.
+
+[N-0173] 04/23/2026 | Shift A | T. Nguyen
+Torque tool calibration, lost about 32 min.
+
+[N-0174] 23-Apr-2026 | Shift B | J. Lindqvist
+Ran to plan.
+
+[N-0175] 04/24/2026 | Shift A | T. Nguyen
+Normal shift.
+
+[N-0176] 24-Apr-2026 | Shift B | J. Lindqvist
+EOL tester down, lost about 15 min.
+
+[N-0177] 25-Apr-2026 | Shift A | T. Nguyen
+Ran to plan.
+
+[N-0178] 04/25/2026 | Shift B | J. Lindqvist
+Normal shift.
+
+[N-0179] 04/27/2026 | Shift A | R. Okafor
+Robot gripper fault, lost about 56 min. Scrapping a lot of pack seal at the station (~36), cracked on install.
+
+[N-0180] 28-Apr-2026 | Shift A | R. Okafor
+Scrapping a lot of gaskets at the station (~31), damaged in handling. 3 packs failed EOL test.
+
+[N-0181] 04/28/2026 | Shift B | M. Haddad
+Scrapping a lot of pack seal at the station (~33), cracked on install. 8 packs failed EOL test.
+
+[N-0182] 04/29/2026 | Shift A | R. Okafor
+No LV harness at line side, stopped. Scrapping a lot of pack seal at the station (~23), bent tabs. 3 packs failed EOL test.
+
+[N-0183] 04/30/2026 | Shift A | R. Okafor
+Line down ~480 min waiting on sense harness.
+
+[N-0184] 2026-04-30 | Shift B | M. Haddad
+Line down ~480 min waiting on LV-HARN.
+
+[N-0185] 2026-05-01 | Shift B | M. Haddad
+No sense harness at line side, stopped. EOL tester down, lost about 41 min.
+
+[N-0186] 02-May-2026 | Shift A | R. Okafor
+Line down ~480 min waiting on LV-HARN.
+
+[N-0187] 02-May-2026 | Shift B | M. Haddad
+No LV harness at line side, stopped.
+
+[N-0188] 05/04/2026 | Shift A | J. Lindqvist
+Robot gripper fault, lost about 46 min. Scrapping a lot of Pack Gasket at the station (~34), cracked on install. 4 packs failed EOL test.
+
+[N-0189] 04-May-2026 | Shift B | T. Nguyen
+Weld cell fault, lost about 39 min. Scrapping a lot of gasket at the station (~34), bent tabs. 5 packs failed EOL test.
+
+[N-0190] 05/05/2026 | Shift A | J. Lindqvist
+Scrapping a lot of gasket at the station (~35), damaged in handling. 3 packs failed EOL test.
+
+[N-0191] 06-May-2026 | Shift A | J. Lindqvist
+Scrapping a lot of gasket at the station (~36), bent tabs. 3 packs failed EOL test.
+
+[N-0192] 05/06/2026 | Shift B | T. Nguyen
+Scrapping a lot of gaskets at the station (~39), out of tolerance.
+
+[N-0193] 05/07/2026 | Shift A | J. Lindqvist
+Scrapping a lot of pack seal at the station (~36), cracked on install. Scheduler says plan goes up to ~156/day from May 10.
+
+[N-0194] 07-May-2026 | Shift B | T. Nguyen
+Scrapping a lot of pack seal at the station (~41), out of tolerance. 3 packs failed EOL test.
+
+[N-0195] 05/08/2026 | Shift A | J. Lindqvist
+Scrapping a lot of gasket at the station (~32), out of tolerance. 5 packs failed EOL test.
+
+[N-0196] 2026-05-09 | Shift A | J. Lindqvist
+Ran to plan.
+
+[N-0197] 2026-05-09 | Shift B | T. Nguyen
+No issues.
+
+[N-0198] 2026-05-11 | Shift A | M. Haddad
+Weld cell fault, lost about 46 min. 3 packs failed EOL test.
+
+[N-0199] 05/11/2026 | Shift B | R. Okafor
+Ran to plan.
+
+[N-0200] 05/12/2026 | Shift A | M. Haddad
+Quiet shift, all good.
+
+[N-0201] 12-May-2026 | Shift B | R. Okafor
+No issues.
+
+[N-0202] 05/13/2026 | Shift A | M. Haddad
+Built 78 of 78.
+
+[N-0203] 05/13/2026 | Shift B | R. Okafor
+Quiet shift, all good.
+
+[N-0204] 2026-05-14 | Shift A | M. Haddad
+Ran to plan.
+
+[N-0205] 2026-05-14 | Shift B | R. Okafor
+Ran to plan.
+
+[N-0206] 15-May-2026 | Shift A | M. Haddad
+3 packs failed EOL test. Coolant Hose Assembly bin looked low at line side, asked WH to check.
+
+[N-0207] 2026-05-16 | Shift A | M. Haddad
+Ran out of LV-HARN, lost 44 min. Scheduler says plan goes up to ~162/day from May 19.
+
+[N-0208] 16-May-2026 | Shift B | R. Okafor
+Line down ~480 min waiting on LV-HARN.
+
+[N-0209] 2026-05-18 | Shift A | T. Nguyen
+Quiet shift, all good.
+
+[N-0210] 19-May-2026 | Shift A | T. Nguyen
+Built 88 of 89.
+
+[N-0211] 19-May-2026 | Shift B | J. Lindqvist
+Ran out of high voltage harness, lost 421 min.
+
+[N-0212] 2026-05-20 | Shift A | T. Nguyen
+Line down ~361 min waiting on BUSBAR-150.
+
+[N-0213] 2026-05-20 | Shift B | J. Lindqvist
+Ran out of busbar 150, lost 426 min. Conveyor jam, lost about 55 min.
+
+[N-0214] 2026-05-21 | Shift A | T. Nguyen
+No Busbar Cu 150 at line side, stopped.
+
+[N-0215] 21-May-2026 | Shift B | J. Lindqvist
+Ran out of Busbar Cu 150, lost 480 min.
+
+[N-0216] 22-May-2026 | Shift A | T. Nguyen
+Ran out of BUSBAR-150, lost 480 min.
+
+[N-0217] 2026-05-22 | Shift B | J. Lindqvist
+Line down ~480 min waiting on Copper Busbar 150mm.
+
+[N-0218] 2026-05-23 | Shift A | T. Nguyen
+No busbar 150 at line side, stopped.
+
+[N-0219] 05/23/2026 | Shift B | J. Lindqvist
+No busbar 150 at line side, stopped.
+
+[N-0220] 25-May-2026 | Shift A | R. Okafor
+3 packs failed EOL test.
+
+[N-0221] 05/25/2026 | Shift B | M. Haddad
+No issues.
+
+[N-0222] 26-May-2026 | Shift A | R. Okafor
 4 packs failed EOL test.
 
-[N-0277] 2026-07-03 | Shift B | T. Nguyen
+[N-0223] 26-May-2026 | Shift B | M. Haddad
+No issues.
+
+[N-0224] 05/27/2026 | Shift A | R. Okafor
+Ran to plan.
+
+[N-0225] 27-May-2026 | Shift B | M. Haddad
+Built 79 of 80.
+
+[N-0226] 05/28/2026 | Shift A | R. Okafor
+3 packs failed EOL test.
+
+[N-0227] 05/28/2026 | Shift B | M. Haddad
+No issues.
+
+[N-0228] 2026-05-29 | Shift A | R. Okafor
+No issues.
+
+[N-0229] 2026-05-29 | Shift B | M. Haddad
+Ran to plan.
+
+[N-0230] 2026-05-30 | Shift A | R. Okafor
+Ran to plan.
+
+[N-0231] 2026-05-30 | Shift B | M. Haddad
+Ran to plan.
+
+[N-0232] 01-Jun-2026 | Shift A | J. Lindqvist
+Weld cell fault, lost about 14 min.
+
+[N-0233] 2026-06-01 | Shift B | T. Nguyen
+No issues.
+
+[N-0234] 02-Jun-2026 | Shift A | J. Lindqvist
+No issues.
+
+[N-0235] 02-Jun-2026 | Shift B | T. Nguyen
+Ran to plan.
+
+[N-0236] 2026-06-03 | Shift A | J. Lindqvist
+Built 78 of 80.
+
+[N-0237] 2026-06-03 | Shift B | T. Nguyen
+No Thermal Interface Pad at line side, stopped.
+
+[N-0238] 2026-06-04 | Shift A | J. Lindqvist
+Built 80 of 80.
+
+[N-0239] 2026-06-04 | Shift B | T. Nguyen
+No issues.
+
+[N-0240] 2026-06-05 | Shift B | T. Nguyen
+Quiet shift, all good.
+
+[N-0241] 06/06/2026 | Shift A | J. Lindqvist
+Ran out of HV connectors, lost 198 min.
+
+[N-0242] 06/06/2026 | Shift B | T. Nguyen
+Line down ~480 min waiting on HV Connector.
+
+[N-0243] 06/08/2026 | Shift A | M. Haddad
+Quiet shift, all good.
+
+[N-0244] 2026-06-08 | Shift B | R. Okafor
+No issues.
+
+[N-0245] 06/09/2026 | Shift B | R. Okafor
+Torque tool calibration, lost about 20 min.
+
+[N-0246] 2026-06-10 | Shift A | M. Haddad
+Quiet shift, all good.
+
+[N-0247] 2026-06-10 | Shift B | R. Okafor
+Conveyor jam, lost about 29 min.
+
+[N-0248] 2026-06-11 | Shift A | M. Haddad
+Scheduler says plan goes up to ~156/day from Jun 21.
+
+[N-0249] 06/11/2026 | Shift B | R. Okafor
+5 packs failed EOL test.
+
+[N-0250] 2026-06-12 | Shift A | M. Haddad
+Weld cell fault, lost about 34 min.
+
+[N-0251] 12-Jun-2026 | Shift B | R. Okafor
+Ran to plan.
+
+[N-0252] 06/13/2026 | Shift B | R. Okafor
+No issues.
+
+[N-0253] 15-Jun-2026 | Shift A | T. Nguyen
 Normal shift.
+
+[N-0254] 06/15/2026 | Shift B | J. Lindqvist
+Ran out of Enclosure Lid, lost 416 min.
+
+[N-0255] 16-Jun-2026 | Shift A | T. Nguyen
+Line down ~480 min waiting on pack lid.
+
+[N-0256] 06/16/2026 | Shift B | J. Lindqvist
+Ran out of ENCL LID, lost 480 min.
+
+[N-0257] 2026-06-17 | Shift A | T. Nguyen
+Ran out of ENCL LID, lost 480 min.
+
+[N-0258] 2026-06-17 | Shift B | J. Lindqvist
+Line down ~432 min waiting on Enclosure Lid. Robot gripper fault, lost about 49 min.
+
+[N-0259] 06/18/2026 | Shift A | T. Nguyen
+No issues.
+
+[N-0260] 2026-06-18 | Shift B | J. Lindqvist
+Weld cell fault, lost about 53 min.
+
+[N-0261] 2026-06-19 | Shift A | T. Nguyen
+Ran to plan.
+
+[N-0262] 2026-06-20 | Shift A | T. Nguyen
+No issues.
+
+[N-0263] 20-Jun-2026 | Shift B | J. Lindqvist
+Quiet shift, all good.
+
+[N-0264] 06/22/2026 | Shift A | R. Okafor
+Weld cell fault, lost about 38 min.
+
+[N-0265] 22-Jun-2026 | Shift B | M. Haddad
+3 packs failed EOL test.
+
+[N-0266] 06/23/2026 | Shift A | R. Okafor
+Built 76 of 78.
+
+[N-0267] 2026-06-23 | Shift B | M. Haddad
+Ran to plan.
+
+[N-0268] 06/24/2026 | Shift B | M. Haddad
+No issues.
+
+[N-0269] 06/25/2026 | Shift A | R. Okafor
+Quiet shift, all good.
+
+[N-0270] 06/25/2026 | Shift B | M. Haddad
+Normal shift.
+
+[N-0271] 06/26/2026 | Shift A | R. Okafor
+Ran to plan.
+
+[N-0272] 06/26/2026 | Shift B | M. Haddad
+Quiet shift, all good.
+
+[N-0273] 2026-06-27 | Shift A | R. Okafor
+busbar 150 bin looked low at line side, asked WH to check.
+
+[N-0274] 2026-06-27 | Shift B | M. Haddad
+EOL tester down, lost about 24 min.
+
+[N-0275] 06/29/2026 | Shift A | J. Lindqvist
+Built 76 of 78.
+
+[N-0276] 29-Jun-2026 | Shift B | T. Nguyen
+busbar 300 bin looked low at line side, asked WH to check.
+
+[N-0277] 30-Jun-2026 | Shift A | J. Lindqvist
+Quiet shift, all good.
+
+[N-0278] 01-Jul-2026 | Shift A | J. Lindqvist
+Built 78 of 78.
+
+[N-0279] 2026-07-01 | Shift B | T. Nguyen
+Quiet shift, all good.
+
+[N-0280] 07/02/2026 | Shift A | J. Lindqvist
+Ran out of HV-HARN, lost 80 min. Robot gripper fault, lost about 56 min.
+
+[N-0281] 2026-07-02 | Shift B | T. Nguyen
+Ran out of HV-HARN, lost 480 min.
+
+[N-0282] 2026-07-03 | Shift A | J. Lindqvist
+Line down ~449 min waiting on pack lid.
+
+[N-0283] 07/03/2026 | Shift B | T. Nguyen
+Line down ~480 min waiting on pack lid.

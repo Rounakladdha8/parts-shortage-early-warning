@@ -46,6 +46,23 @@ change_date,affected_date,old_units,new_units,reason
 2026-05-15,2026-06-06,120,160,Customer pull-in
 05/15/2026,06/08/2026,120,160,Customer pull-in
 2026-05-15,2026-06-09,120,160,Customer pull-in
-2026-05-15,2026-05-26,120,160,Customer pull-in
-05/15/2026,06/05/2026,120,160,Customer pull-in
-2026-03-18,2026-03-24,120,126,Customer pull-in
+07-May-2026,11-May-2026,120,156,
+2026-05-07,2026-05-12,120,156,Holiday make-up
+07-May-2026,13-May-2026,120,156,Holiday make-up
+07-May-2026,14-May-2026,120,156,Holiday make-up
+2026-05-15,2026-05-19,132,178,Model mix change
+15-May-2026,20-May-2026,132,178,Model mix change
+11-Jun-2026,22-Jun-2026,120,156,
+2026-06-11,2026-06-23,120,156,Model mix change
+06/11/2026,06/24/2026,120,156,Model mix change
+06/11/2026,06/25/2026,120,156,Model mix change
+2026-06-11,2026-06-26,120,156,
+11-Jun-2026,27-Jun-2026,120,156,Model mix change
+2026-06-11,2026-06-29,120,156,Model mix change
+2026-06-11,2026-06-30,120,156,Model mix change
+2026-06-11,2026-07-01,120,156,Model mix change
+2026-06-11,2026-07-02,120,156,Model mix change
+2026-06-11,2026-07-03,120,156,Model mix change
+03/05/2026,03/19/2026,108,147,
+2026-05-15,2026-05-27,120,160,Customer pull-in
+2026-05-15,2026-06-06,120,160,Customer pull-in

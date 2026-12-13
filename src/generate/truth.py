@@ -1,7 +1,11 @@
 """Work out the TRUE cause of every line stop, using "what if" re-runs.
 
 Method (counterfactual attribution):
-  1. Run the world with every planted scenario on.          -> the stops we record
+  "Scenario" here means every possible cause we test: the 8 planted scenarios AND the
+  large normal plan increases (origin "normal"), so a stop caused by a big normal plan
+  increase is credited to a plan change too, not hidden as "background".
+
+  1. Run the world with every scenario on.                  -> the stops we record
   2. For each scenario, run it again with only that one off.
   3. A stop (day, part) is CAUSED by a scenario if BOTH:
        a) it disappears when that scenario is removed, and
@@ -22,7 +26,7 @@ The results are written ONLY to the answers folder.
 from collections import defaultdict
 
 from . import config as C
-from .scenarios import sample_scenarios
+from .scenarios import all_possible_causes
 from .simulate import simulate
 
 EVENT_GAP_DAYS = 3   # stop days for the same part closer than this belong to one event
@@ -82,7 +86,7 @@ def influence_window(sc: dict, world: dict, part: str):
 
 
 def build_world_with_truth(seed: int) -> dict:
-    scenarios = sample_scenarios(seed)
+    scenarios = all_possible_causes(seed)      # planted scenarios + large normal plan increases
     all_ids = {s["scenario_id"] for s in scenarios}
     world = simulate(seed, scenarios, all_ids)
 
@@ -133,6 +137,7 @@ def build_world_with_truth(seed: int) -> dict:
                  lost_packs=sum(r["short_packs"] for r in e["rows"]),
                  causes=causes,
                  cause_types=sorted({sc_by_id[c]["type"] for c in planted}) or ["background"],
+                 cause_origins=sorted({sc_by_id[c]["origin"] for c in planted}) or ["background"],
                  first_signal_day=min(signals) if signals else None)
         e["warning_possible_days"] = (e["first_day"] - e["first_signal_day"]
                                       if e["first_signal_day"] is not None else None)

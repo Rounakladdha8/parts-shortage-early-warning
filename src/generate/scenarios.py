@@ -9,6 +9,12 @@ Each seed gets 8 scenarios at random times and on random parts:
 
 A scenario is planted, not guaranteed: whether it really stops the line is decided
 by the simulation, and the answers record what actually happened.
+
+Large NORMAL plan increases (origin "normal") also happen: 3 per seed, the same size
+as planted ones (+25-40%), two lasting 2-5 days and one lasting 8-15 days. They are part
+of normal business, are NOT placed to cause shortages, and use their own random stream
+(so the planted scenarios do not change). They still go through the same what-if check:
+if one stops the line, that stop is credited to a plan change.
 """
 from . import config as C
 from .rand import krng
@@ -30,7 +36,7 @@ def sample_scenarios(seed: int) -> list[dict]:
     for i, kind in enumerate(kinds):
         slot_start = FIRST_DAY + i * slot_len
         d0 = int(slot_start + rng.integers(0, slot_len - 6))
-        sc = {"scenario_id": f"SC{i + 1}", "type": kind, "start_day": d0}
+        sc = {"scenario_id": f"SC{i + 1}", "origin": "planted", "type": kind, "start_day": d0}
         if kind == "late_supplier":
             sc["part_id"] = str(rng.choice(C.PART_IDS))
             sc["delay_days"] = int(rng.integers(7, 15))
@@ -53,6 +59,42 @@ def sample_scenarios(seed: int) -> list[dict]:
             sc["reason"] = str(krng(seed, "plan_reason", sc["scenario_id"]).choice(INCREASE_REASONS))
         scenarios.append(sc)
     return scenarios
+
+
+def plan_window(sc: dict) -> range:
+    """Production days a plan-change scenario affects."""
+    first = sc["start_day"] + sc["notice_days"]
+    return range(first, first + sc["length_days"])
+
+
+def sample_large_plan_increases(seed: int, planted: list[dict]) -> list[dict]:
+    """Large normal plan increases. Their days never overlap a planted plan change or each
+    other (so two increases never stack), but nothing else about them is steered."""
+    rng = krng(seed, "large_plan")
+    taken = set()
+    for sc in planted:
+        if sc["type"] == "plan_change":
+            taken |= set(plan_window(sc))
+    out = []
+    for i, (lo, hi) in enumerate([(2, 6), (2, 6), (8, 16)]):      # two short, one longer
+        for _ in range(200):
+            sc = {"scenario_id": f"NP{i + 1}", "origin": "normal", "type": "plan_change", "part_id": None,
+                  "start_day": int(rng.integers(5, C.N_DAYS - 20)),
+                  "notice_days": int(rng.integers(3, 11)),            # same notice as planted ones
+                  "length_days": int(rng.integers(lo, hi)),
+                  "factor": round(float(rng.uniform(1.25, 1.40)), 2),  # same size as planted ones
+                  "reason": str(rng.choice(INCREASE_REASONS))}
+            if not taken & set(plan_window(sc)):
+                taken |= set(plan_window(sc))
+                out.append(sc)
+                break
+    return out
+
+
+def all_possible_causes(seed: int) -> list[dict]:
+    """Everything the what-if check tests: the planted scenarios plus large normal increases."""
+    planted = sample_scenarios(seed)
+    return planted + sample_large_plan_increases(seed, planted)
 
 
 def sample_background_plan_changes(seed: int) -> list[dict]:
