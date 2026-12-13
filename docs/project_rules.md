@@ -45,6 +45,11 @@ method may use **only what was known by the end of day *d***:
   day *d* while *d* ≤ `promised_date` + 14 days. After that they are dropped from the projection and
   put on a **buyer check** list ("confirm whether this order arrived"). The same rule applies to all
   three methods.
+- **No alerts before 7 days of history.** The projection learns working weekdays and the normal
+  plan from production history; with less than 7 calendar days of history it would plan zero use
+  on weekdays not seen yet. So no method (basic rule, projection baseline, early warning) raises an
+  alert on an as-of date earlier than the first production date + 6 days (seed 42: 2026-01-11), and
+  those days are left out of the scoring for all three alike.
 - Row-level cleaning (formats, duplicates, typos) may use the whole file. A production re-entry
   correction is assumed to have been entered on the same day as the shift.
 

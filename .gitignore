@@ -11,3 +11,5 @@ __pycache__/
 *.sqlite
 data/dev_runs/
 answers/dev_runs/
+# Tableau exports are rebuilt with: python -m src.pipeline.export_tableau
+exports/
