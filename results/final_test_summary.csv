@@ -1,0 +1,6 @@
+method,line_stop_days_total,per_seed_mean,per_seed_sd,per_seed_min,per_seed_max,events,caught,missed,median_warn_days,false_alarms_total,false_alarms_per_seed_mean,false_alarms_per_seed_sd,expedites,vs_projection_stop_days_mean,seeds_better_than_projection,seeds_worse_than_projection
+no response,823,41.2,6.6,31,54,312,0,312,,0,0.0,0.0,0,11.0,1,19
+1 basic rule,369,18.4,6.5,10,36,312,290,22,4.0,1247,62.4,12.4,1550,-11.8,20,0
+2 projection,604,30.2,4.9,22,42,312,210,102,7.0,331,16.6,7.3,542,0.0,0,0
+3 early warning OFFICIAL (no emails),473,23.6,8.2,12,41,312,246,66,7.0,393,19.6,7.0,680,-6.6,17,2
+3b early warning SECONDARY (all evidence),430,21.5,6.7,11,41,312,278,34,7.0,390,19.5,6.7,675,-8.7,19,1

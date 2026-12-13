@@ -15,11 +15,11 @@ def test_project_pipeline_and_app_follow_the_rules():
     assert find_violations(ROOT) == []
 
 
-def test_heldout_seeds_untouched():
-    """1001-1020 must not even be generated before the final Phase 5 test.
-    Remove this check only when that final test is run, and say so in the commit."""
-    assert not (ROOT / "data" / "eval_runs").exists()
-    assert not (ROOT / "answers" / "eval_runs").exists()
+def test_heldout_seeds_only_with_their_single_result():
+    """Before the final test, 1001-1020 had to be absent. The final test has now run once (2026-12-12),
+    so held-out data may exist only together with its recorded result, which is never regenerated."""
+    if (ROOT / "data" / "eval_runs").exists() or (ROOT / "answers" / "eval_runs").exists():
+        assert (ROOT / "results" / "final_test_by_seed.csv").exists()
     assert set(C.DEV_SEEDS).isdisjoint(C.EVAL_SEEDS)
     assert C.DEV_SEEDS == [42, 43, 44, 45, 46]
 

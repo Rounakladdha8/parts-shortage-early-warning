@@ -1,0 +1,101 @@
+method,seed,events,caught,missed,false_alarms,alerts_during_stop,expedites,line_stop_days,warn_days_median,warn_days_list
+no response,1001,18,0,18,0,0,0,38,,
+1 basic rule,1001,18,17,1,64,1,82,11,5.0,14 4 7 5 4 4 3 3 7 6 2 1 5 5 4 10 10
+2 projection,1001,18,13,5,19,1,31,23,9.0,8 7 7 7 10 13 7 6 10 9 12 14 14
+3 early warning OFFICIAL (no emails),1001,18,14,4,20,3,36,17,8.5,8 7 7 7 1 10 13 7 6 10 9 12 14 14
+3b early warning SECONDARY (all evidence),1001,18,15,3,24,3,41,19,8.0,8 7 7 7 7 1 10 13 7 6 10 9 12 14 14
+no response,1002,13,0,13,0,0,0,41,,
+1 basic rule,1002,13,12,1,44,1,57,18,4.0,5 3 3 6 4 4 4 3 7 2 4 3
+2 projection,1002,13,8,5,9,1,18,37,7.0,5 7 7 7 10 11 7 7
+3 early warning OFFICIAL (no emails),1002,13,11,2,12,2,25,38,7.0,1 1 6 7 7 7 10 11 7 7 4
+3b early warning SECONDARY (all evidence),1002,13,12,1,12,1,25,16,7.0,7 5 6 8 7 7 7 10 11 7 7 7
+no response,1003,17,0,17,0,0,0,54,,
+1 basic rule,1003,17,16,1,46,1,63,18,4.0,3 5 3 6 5 4 4 5 14 2 3 3 4 4 4 11
+2 projection,1003,17,13,4,19,1,33,30,7.0,5 7 7 8 8 8 7 8 7 7 7 7 13
+3 early warning OFFICIAL (no emails),1003,17,15,2,24,1,40,23,7.0,1 5 7 7 8 8 8 3 7 8 7 7 7 7 13
+3b early warning SECONDARY (all evidence),1003,17,15,2,24,1,40,24,7.0,6 5 7 7 8 8 8 7 7 8 7 7 7 7 13
+no response,1004,19,0,19,0,0,0,44,,
+1 basic rule,1004,19,19,0,46,0,64,25,5.0,6 4 3 3 13 5 5 6 3 2 2 2 6 2 3 6 6 8 7
+2 projection,1004,19,16,3,7,0,22,31,7.0,7 7 7 14 7 6 7 7 7 7 7 8 9 9 10 14
+3 early warning OFFICIAL (no emails),1004,19,17,2,14,1,31,21,7.0,2 7 7 7 14 7 6 7 7 7 10 7 8 9 9 10 14
+3b early warning SECONDARY (all evidence),1004,19,18,1,12,0,29,21,7.0,2 7 7 7 14 7 6 4 7 7 7 10 7 8 9 9 10 14
+no response,1005,15,0,15,0,0,0,40,,
+1 basic rule,1005,15,13,2,43,2,58,10,5.0,4 6 5 3 7 2 3 5 4 4 6 7 5
+2 projection,1005,15,5,10,16,2,23,31,8.0,7 8 10 8 7
+3 early warning OFFICIAL (no emails),1005,15,9,6,17,4,30,29,7.0,1 2 7 1 2 8 10 8 7
+3b early warning SECONDARY (all evidence),1005,15,15,0,17,0,32,16,5.0,1 8 2 1 4 7 1 2 8 10 8 7 5 3 8
+no response,1006,15,0,15,0,0,0,31,,
+1 basic rule,1006,15,14,1,55,0,70,17,4.0,14 4 4 7 14 2 13 4 3 3 3 3 5 2
+2 projection,1006,15,11,4,15,0,26,33,7.0,7 7 12 4 7 7 7 8 8 8 8
+3 early warning OFFICIAL (no emails),1006,15,11,4,16,4,30,25,7.0,7 7 12 7 7 7 7 8 8 8 8
+3b early warning SECONDARY (all evidence),1006,15,14,1,16,2,31,25,7.0,5 7 7 12 7 7 7 2 7 8 8 8 8 8
+no response,1007,14,0,14,0,0,0,39,,
+1 basic rule,1007,14,13,1,69,0,82,18,4.0,2 3 3 4 4 4 6 3 4 6 3 6 5
+2 projection,1007,14,9,5,12,0,21,27,8.0,8 7 8 8 8 9 12 3 7
+3 early warning OFFICIAL (no emails),1007,14,10,4,16,3,28,23,8.0,13 7 8 8 8 9 12 14 2 7
+3b early warning SECONDARY (all evidence),1007,14,13,1,14,1,27,18,8.0,2 13 7 8 8 8 9 12 5 5 14 7 7
+no response,1008,12,0,12,0,0,0,33,,
+1 basic rule,1008,12,11,1,55,1,67,26,4.0,3 4 6 5 5 3 3 2 2 6 5
+2 projection,1008,12,8,4,8,0,16,30,7.0,3 7 6 7 7 7 7 9
+3 early warning OFFICIAL (no emails),1008,12,9,3,11,2,22,25,7.0,7 7 8 7 7 7 7 9 3
+3b early warning SECONDARY (all evidence),1008,12,11,1,11,1,22,25,7.0,7 2 7 8 5 7 7 7 7 9 7
+no response,1009,11,0,11,0,0,0,50,,
+1 basic rule,1009,11,10,1,64,1,74,17,4.0,5 4 4 3 3 4 3 10 3 14
+2 projection,1009,11,8,3,26,1,33,28,8.5,7 6 7 8 10 14 9 14
+3 early warning OFFICIAL (no emails),1009,11,8,3,29,4,39,13,9.5,7 10 7 8 10 14 9 14
+3b early warning SECONDARY (all evidence),1009,11,9,2,26,2,35,21,9.0,4 7 10 7 8 10 14 9 14
+no response,1010,16,0,16,0,0,0,39,,
+1 basic rule,1010,16,16,0,87,0,101,15,5.0,1 4 4 3 3 5 6 5 6 6 6 14 3 5 14 4
+2 projection,1010,16,12,4,33,0,44,28,8.5,8 7 7 7 7 10 9 9 12 9 14 7
+3 early warning OFFICIAL (no emails),1010,16,13,3,37,5,54,18,8.0,8 7 7 7 7 7 10 9 9 12 9 14 7
+3b early warning SECONDARY (all evidence),1010,16,12,4,36,3,50,24,8.5,8 7 7 7 7 10 9 9 12 9 14 7
+no response,1011,14,0,14,0,0,0,45,,
+1 basic rule,1011,14,12,2,67,2,81,15,10.0,3 3 14 14 14 14 4 4 4 14 14 6
+2 projection,1011,14,6,8,12,1,19,37,7.0,6 7 7 9 7 6
+3 early warning OFFICIAL (no emails),1011,14,10,4,13,1,22,19,6.5,6 7 7 1 9 2 14 4 14 4
+3b early warning SECONDARY (all evidence),1011,14,12,2,13,0,23,14,5.5,6 7 7 4 5 9 2 14 4 14 5 4
+no response,1012,14,0,14,0,0,0,44,,
+1 basic rule,1012,14,12,2,61,1,74,13,4.0,3 3 3 6 4 4 4 2 12 6 5 5
+2 projection,1012,14,9,5,14,1,24,32,7.0,7 7 9 10 9 2 7 7 7
+3 early warning OFFICIAL (no emails),1012,14,11,3,19,3,33,25,7.0,7 7 9 10 9 2 7 4 7 7 7
+3b early warning SECONDARY (all evidence),1012,14,13,1,21,1,35,25,7.0,7 7 7 9 10 9 2 7 4 13 7 7 6
+no response,1013,13,0,13,0,0,0,33,,
+1 basic rule,1013,13,13,0,83,0,97,14,5.0,5 9 3 3 5 5 6 14 4 4 3 7 2
+2 projection,1013,13,8,5,22,0,30,25,7.0,7 7 8 4 7 8 8 7
+3 early warning OFFICIAL (no emails),1013,13,11,2,27,2,40,25,7.0,5 7 7 5 3 8 7 7 8 13 7
+3b early warning SECONDARY (all evidence),1013,13,12,1,25,1,38,22,7.0,3 5 7 7 7 3 8 7 7 8 13 7
+no response,1014,10,0,10,0,0,0,34,,
+1 basic rule,1014,10,9,1,64,1,74,17,3.0,6 3 2 2 3 3 6 3 4
+2 projection,1014,10,6,4,14,1,21,26,7.5,7 7 8 8 8 7
+3 early warning OFFICIAL (no emails),1014,10,8,2,17,2,27,21,7.0,4 1 7 7 8 8 8 7
+3b early warning SECONDARY (all evidence),1014,10,9,1,19,1,29,16,7.0,4 7 7 7 8 8 8 7 3
+no response,1015,24,0,24,0,0,0,41,,
+1 basic rule,1015,24,23,1,61,0,84,17,4.0,4 3 2 4 4 4 3 5 6 4 5 2 2 2 2 4 5 4 4 4 6 6 5
+2 projection,1015,24,20,4,16,0,36,29,7.5,6 8 8 8 8 7 10 10 11 6 6 6 7 12 7 7 7 8 8 6
+3 early warning OFFICIAL (no emails),1015,24,20,4,19,4,43,21,8.0,6 8 8 8 8 7 8 10 11 6 6 6 7 12 7 7 7 8 8 11
+3b early warning SECONDARY (all evidence),1015,24,23,1,17,0,40,32,7.0,4 2 6 8 8 8 8 7 8 10 11 6 6 6 6 7 12 7 7 7 8 8 11
+no response,1016,22,0,22,0,0,0,48,,
+1 basic rule,1016,22,20,2,55,2,78,29,4.0,14 7 4 4 4 5 7 3 3 3 7 2 3 2 3 4 7 3 5 5
+2 projection,1016,22,18,4,17,1,35,32,7.0,7 7 8 7 10 7 7 7 14 1 6 7 7 7 10 11 13 12
+3 early warning OFFICIAL (no emails),1016,22,21,1,19,3,42,19,7.0,6 4 7 7 8 7 10 7 7 7 4 14 1 6 7 7 7 10 11 13 12
+3b early warning SECONDARY (all evidence),1016,22,21,1,18,1,39,20,7.0,6 7 7 7 8 7 10 7 7 7 4 14 1 6 7 7 7 10 11 13 12
+no response,1017,16,0,16,0,0,0,34,,
+1 basic rule,1017,16,15,1,71,1,87,16,5.0,4 3 5 6 3 7 3 14 3 4 6 4 14 14 14
+2 projection,1017,16,9,7,12,0,20,22,8.0,7 6 7 8 9 10 8 14 8
+3 early warning OFFICIAL (no emails),1017,16,13,3,15,4,30,17,8.0,14 2 4 9 4 6 7 8 9 10 8 14 8
+3b early warning SECONDARY (all evidence),1017,16,15,1,16,1,29,17,8.0,14 7 2 7 9 8 4 6 7 8 9 10 8 14 8
+no response,1018,14,0,14,0,0,0,46,,
+1 basic rule,1018,14,13,1,65,1,78,24,5.0,6 4 5 5 3 9 4 3 1 13 4 7 8
+2 projection,1018,14,11,3,31,0,41,27,8.0,8 7 8 11 8 8 1 1 13 7 10
+3 early warning OFFICIAL (no emails),1018,14,12,2,32,1,44,12,7.5,2 7 8 11 8 8 6 4 13 7 2 10
+3b early warning SECONDARY (all evidence),1018,14,11,3,31,1,42,11,8.0,7 8 11 8 8 6 4 13 7 9 10
+no response,1019,17,0,17,0,0,0,52,,
+1 basic rule,1019,17,15,2,67,1,83,36,4.0,5 2 3 4 4 5 5 5 4 3 3 4 2 2 14
+2 projection,1019,17,9,8,21,1,31,42,7.0,7 3 7 7 7 7 6 6 10
+3 early warning OFFICIAL (no emails),1019,17,9,8,23,5,37,41,7.0,7 3 7 7 7 7 6 6 10
+3b early warning SECONDARY (all evidence),1019,17,12,5,23,4,39,41,6.5,7 3 7 7 7 7 2 1 6 6 6 10
+no response,1020,18,0,18,0,0,0,37,,
+1 basic rule,1020,18,17,1,80,0,96,13,4.0,3 5 4 8 2 3 1 14 14 4 3 14 3 5 10 9 4
+2 projection,1020,18,11,7,8,0,18,34,7.0,7 3 7 6 14 7 6 7 12 11 13
+3 early warning OFFICIAL (no emails),1020,18,14,4,13,3,27,41,8.5,1 13 2 5 7 10 14 3 14 6 7 12 11 13
+3b early warning SECONDARY (all evidence),1020,18,16,2,15,1,29,23,8.5,3 5 13 8 5 7 10 14 7 9 14 6 7 12 11 13
