@@ -33,6 +33,12 @@ python -m pytest tests -q
 - **Emails and shift notes come from templates.** They use a fixed set of sentence patterns with varied
   part names, date formats and reply quotes. Real messages are far more varied, so text-extraction
   accuracy here will be **higher than it would be on real email**.
+- **The stock projection assumes an overdue order arrives tomorrow.** An open order already past its
+  promised date has no better date in the order data, so the plain projection treats it as
+  arriving the next day. This is optimistic: a late supplier can keep a part looking safe until it
+  runs out (seed 42, 2026-02-19: LV Sense Harness rated LOW with 1.2 days of stock, two days
+  before a line stop). The projection also ignores orders the plant has not placed yet, so
+  short-lead parts can be flagged and then refilled in time (false alarms).
 - The plant's ordering rule is a simple reorder-point rule that ignores plan changes; real planning
   systems differ.
 - True causes are found by "what if" re-runs plus a physical-reach check. A small "butterfly effect"
