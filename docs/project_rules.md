@@ -16,6 +16,9 @@ Changing one later must be written down here with the date and the reason.
   written by hand, and every alias in it must be a string that actually appears in `data/raw/`.
 - Only `src/generate` (which writes it) and `src/evaluate` (which scores, after the pipeline has run)
   may open `answers/`.
+- The app's Results page may also show `results/final_test_*.csv`: the aggregate scores of the held-out
+  test, published after it ran once. They say nothing about which part is short on any day of the data
+  the app shows. The app reads the frozen early-warning settings from `src/evaluate/*_setting.json`.
 - Enforced by `tests/test_guards.py`.
 
 ## 3. Seeds

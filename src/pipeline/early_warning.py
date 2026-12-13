@@ -86,8 +86,11 @@ def projection_alerts(base: dict) -> set:
     return set(r.loc[r["risk"] == "HIGH", "part_id"])
 
 
-def early_warning(base: dict, asof: str, ctx: Context, params: dict | None = None) -> pd.DataFrame:
-    """One row per part: alert (bool), first_short_day, min_balance_7d, evidence (list of sentences)."""
+def early_warning(base: dict, asof: str, ctx: Context, params: dict | None = None,
+                  with_projection: bool = False):
+    """One row per part: alert (bool), first_short_day, min_balance_7d, evidence (list of sentences).
+    with_projection=True also returns the corrected 7-day projection the alert was based on
+    (part_id, day, days_ahead, demand, receipts, balance), for display only. The result is the same."""
     p = {**DEFAULTS, **(params or {})}
     d0 = date.fromisoformat(asof)
     evidence = {pid: [] for pid in ctx.parts["part_id"]}
@@ -192,4 +195,6 @@ def early_warning(base: dict, asof: str, ctx: Context, params: dict | None = Non
     for pid in res.index[res["alert"] & res["first_short_day"].notna()]:
         res.at[pid, "evidence"] = [f"adjusted projection goes below zero on {res.at[pid, 'first_short_day']}"] \
                                   + res.at[pid, "evidence"]
+    if with_projection:
+        return res.reset_index(), proj[["part_id", "day", "days_ahead", "demand", "receipts", "balance"]].copy()
     return res.reset_index()

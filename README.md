@@ -14,11 +14,13 @@ pip install -r requirements.txt
 python -m src.generate.generate          # seed 42 -> data/raw/ and answers/
 python -m src.generate.generate --dev    # dev seeds 43-46
 python -m pytest tests -q
+streamlit run app/streamlit_app.py      # the app (builds data/clean/plant.sqlite if missing)
 ```
 
 ## Project layout
 - `data/raw/`: the messy plant data (the only input to the pipeline)
 - `answers/`: the answer key: what really happened (the pipeline and app never read it)
+- `app/`: the Streamlit app (parts at risk, why is this flagged?, question box, results)
 - `docs/data_dictionary.md`: what every column means, plus the known data quality issues
 - `docs/project_rules.md`: the honesty rules (no hindsight, held-out seeds, same response to alerts)
 

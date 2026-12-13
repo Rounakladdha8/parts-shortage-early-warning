@@ -1,3 +1,5 @@
 numpy>=1.26
 pandas>=2.0
 pytest>=8.0
+streamlit>=1.43
+altair>=5.0
