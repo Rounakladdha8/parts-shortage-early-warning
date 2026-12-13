@@ -51,7 +51,7 @@ def test_same_seed_same_files(dev, tmp_path):
 
 
 def test_different_seed_different_world():
-    a, b = build_world_with_truth(7), build_world_with_truth(8)
+    a, b = build_world_with_truth(43), build_world_with_truth(44)
     assert [s["start_day"] for s in a["scenarios"]] != [s["start_day"] for s in b["scenarios"]]
 
 
@@ -86,11 +86,26 @@ def test_raw_data_does_not_leak_answers(dev):
             assert word not in text.lower(), f"'{word}' leaked into {f.name}"
 
 
-def test_pipeline_and_app_code_never_mention_answers():
-    """Standing guard for later phases: only src/generate and src/evaluate may touch answers/."""
-    for folder in ("src/pipeline", "app"):
-        for f in (ROOT / folder).rglob("*.py") if (ROOT / folder).exists() else []:
-            assert "answers" not in f.read_text(encoding="utf-8"), f"{f} references the answer key"
+# (the pipeline/app guard lives in tests/test_guards.py)
+
+
+@pytest.mark.parametrize("seed", C.DEV_SEEDS)
+def test_plan_change_reasons_do_not_reveal_planted_changes(seed):
+    """Planted and normal increases share one reason pool, so the reason text is no clue."""
+    from src.generate.scenarios import DECREASE_REASONS, INCREASE_REASONS, sample_scenarios
+    from src.generate.simulate import build_plan
+    scen = sample_scenarios(seed)
+    _, changes = build_plan(seed, scen, {s["scenario_id"] for s in scen})
+    planted = [c for c in changes if c["scenario_id"]]
+    normal_up = [c for c in changes if not c["scenario_id"] and c["new_units"] > c["old_units"]]
+    assert planted, "every seed plants plan changes"
+    for c in planted + normal_up:
+        assert c["reason"] in INCREASE_REASONS, c
+    for c in changes:
+        if c["new_units"] < c["old_units"]:
+            assert c["reason"] in DECREASE_REASONS, c
+    # the planted reasons come from exactly the pool normal increases use (nothing planted-only)
+    assert all(s["reason"] in INCREASE_REASONS for s in scen if s["type"] == "plan_change")
 
 
 # ---------------------------------------------------------------- the mess is really there
@@ -129,6 +144,13 @@ def test_no_scenarios_means_few_stops():
     from src.generate.simulate import simulate
     w = simulate(C.DEV_SEED, sample_scenarios(C.DEV_SEED), enabled=set())
     assert len({s["day"] for s in w["stops"]}) <= 5
+
+
+@pytest.mark.parametrize("seed", C.DEV_SEEDS[1:])
+def test_other_dev_seeds_plant_working_causes(seed):
+    w = build_world_with_truth(seed)
+    assert len(w["events"]) > 0
+    assert sum(s["caused_stop"] for s in w["scenarios"]) >= 4
 
 
 def test_truth_events_have_causes_and_signals(dev):

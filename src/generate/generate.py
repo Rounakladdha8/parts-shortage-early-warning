@@ -1,11 +1,13 @@
 """Phase 1 entry point: generate one SIMULATED dataset and its answer key.
 
-    python -m src.generate.generate                 # dev seed 42 -> data/raw + answers/
-    python -m src.generate.generate --eval          # 20 held-out seeds (only for Phase 5)
+    python -m src.generate.generate                 # seed 42 -> data/raw + answers/
+    python -m src.generate.generate --dev           # seeds 43-46 too (build/tune runs)
+    python -m src.generate.generate --eval          # 20 held-out seeds (ONLY for the final Phase 5 test)
 
 Raw data (what the plant has)       -> data/raw/                 (pipeline reads this)
 Answer key (what really happened)   -> answers/                  (pipeline NEVER reads this)
-Held-out runs                       -> data/eval_runs/seed_N/raw + answers/eval_runs/seed_N/
+Extra dev runs (seeds 43-46)        -> data/dev_runs/seed_N/raw + answers/dev_runs/seed_N/
+Held-out runs (seeds 1001-1020)     -> data/eval_runs/seed_N/raw + answers/eval_runs/seed_N/
 """
 import argparse
 import json
@@ -97,13 +99,20 @@ def generate(seed: int, raw_dir: Path, answers_dir: Path) -> dict:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=C.DEV_SEED)
+    ap.add_argument("--dev", action="store_true", help="also generate dev seeds 43-46")
     ap.add_argument("--eval", action="store_true", help="generate the 20 held-out seeds (Phase 5 only)")
     args = ap.parse_args()
+    if args.dev:
+        for s in C.DEV_SEEDS:
+            if s == C.DEV_SEED:
+                continue
+            w = generate(s, ROOT / "data" / "dev_runs" / f"seed_{s}" / "raw", ROOT / "answers" / "dev_runs" / f"seed_{s}")
+            print(f"seed {s}: {len({x['day'] for x in w['stops']})} line-stop days, {len(w['events'])} shortage events")
     if args.eval:
         for s in C.EVAL_SEEDS:
             generate(s, ROOT / "data" / "eval_runs" / f"seed_{s}" / "raw", ROOT / "answers" / "eval_runs" / f"seed_{s}")
             print(f"seed {s} done")
-    else:
+    if not args.eval:
         w = generate(args.seed, ROOT / "data" / "raw", ROOT / "answers")
         days = len({s["day"] for s in w["stops"]})
         print(f"seed {args.seed}: {len(w['pos'])} POs, {days} line-stop days, {len(w['events'])} shortage events")

@@ -11,8 +11,9 @@ N_DAYS = 180                    # days of recorded data: day 0 .. day 179
 WARMUP_DAYS = 60                # simulated before day 0 so the order pipeline is "lived in"
 
 # ---- Seeds ----------------------------------------------------------------
-DEV_SEED = 42                               # used for building and tuning
-EVAL_SEEDS = list(range(1001, 1021))        # 20 held-out runs, ONLY for the final Phase 5 test
+DEV_SEED = 42                               # main dataset (data/raw), used for building
+DEV_SEEDS = [42, 43, 44, 45, 46]            # ALL building and tuning happens on these five
+EVAL_SEEDS = list(range(1001, 1021))        # 20 held-out runs: untouched until the final Phase 5 test
 
 # ---- Line -----------------------------------------------------------------
 SHIFTS = ["A", "B"]

@@ -1,0 +1,83 @@
+"""Standing guards for every phase. These protect the honesty of the results."""
+from pathlib import Path
+
+import pandas as pd
+import pytest
+
+from src.generate import config as C
+from tests.guard import find_violations
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+# ---------------------------------------------------------------- the real project
+def test_project_pipeline_and_app_follow_the_rules():
+    assert find_violations(ROOT) == []
+
+
+def test_heldout_seeds_untouched():
+    """1001-1020 must not even be generated before the final Phase 5 test.
+    Remove this check only when that final test is run, and say so in the commit."""
+    assert not (ROOT / "data" / "eval_runs").exists()
+    assert not (ROOT / "answers" / "eval_runs").exists()
+    assert set(C.DEV_SEEDS).isdisjoint(C.EVAL_SEEDS)
+    assert C.DEV_SEEDS == [42, 43, 44, 45, 46]
+
+
+def test_generator_never_writes_the_alias_file():
+    """The alias file must be written by hand, not produced from the generator's own alias list."""
+    for f in (ROOT / "src" / "generate").glob("*.py"):
+        assert "part_aliases" not in f.read_text(encoding="utf-8"), f
+
+
+def test_alias_file_only_contains_names_seen_in_raw_data():
+    """Every alias in reference/part_aliases.csv must be a string that really appears in data/raw.
+    (Skipped until the file is written in Phase 2.)"""
+    path = ROOT / "reference" / "part_aliases.csv"
+    if not path.exists():
+        pytest.skip("alias file is written by hand in Phase 2")
+    raw = " ".join(f.read_text(encoding="utf-8").lower() for f in (ROOT / "data" / "raw").iterdir())
+    aliases = pd.read_csv(path, dtype=str)
+    missing = [a for a in aliases["alias"] if a.strip().lower() not in raw]
+    assert not missing, f"aliases not found in raw data: {missing}"
+
+
+# ---------------------------------------------------------------- prove the guard can fail
+BAD_CODE = {
+    "import src.generate": "import src.generate\n",
+    "import src.generate.config as C": "import src.generate.config as C\n",
+    "from src.generate import config": "from src.generate import config\n",
+    "from src.generate.config import PART": "from src.generate.config import PART\n",
+    "from src import generate": "from src import generate\n",
+    "relative: from ..generate import config": "from ..generate import config\n",
+    "relative: from .. import generate": "from .. import generate\n",
+    "importlib string": "import importlib\nimportlib.import_module('src.generate.config')\n",
+    "path with slash": "open('answers/scenarios.json')\n",
+    "pathlib join": "from pathlib import Path\nPath('x') / 'answers' / 'scenarios.json'\n",
+    "windows path": "open(r'..\\\\answers\\\\true_shipments.csv')\n",
+    "held-out runs": "p = 'data/eval_runs/seed_1001/raw'\n",
+}
+
+
+@pytest.mark.parametrize("label", list(BAD_CODE))
+@pytest.mark.parametrize("folder", ["src/pipeline", "app"])
+def test_guard_catches_bad_code(tmp_path, folder, label):
+    f = tmp_path / folder / "bad.py"
+    f.parent.mkdir(parents=True)
+    f.write_text(BAD_CODE[label], encoding="utf-8")
+    assert find_violations(tmp_path), f"guard missed: {label} in {folder}"
+
+
+def test_guard_catches_sql_reading_answers(tmp_path):
+    f = tmp_path / "src/pipeline/load.sql"
+    f.parent.mkdir(parents=True)
+    f.write_text("SELECT * FROM read_csv('answers/true_shipments.csv');", encoding="utf-8")
+    assert find_violations(tmp_path)
+
+
+def test_guard_allows_clean_code(tmp_path):
+    f = tmp_path / "src/pipeline/clean.py"
+    f.parent.mkdir(parents=True)
+    f.write_text("import pandas as pd\nRAW = 'data/raw'\naliases = pd.read_csv('reference/part_aliases.csv')\n"
+                 "# the app's question box gives answers only from query results\n", encoding="utf-8")
+    assert find_violations(tmp_path) == []

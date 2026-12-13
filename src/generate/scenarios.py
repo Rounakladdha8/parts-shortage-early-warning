@@ -10,13 +10,16 @@ Each seed gets 8 scenarios at random times and on random parts:
 A scenario is planted, not guaranteed: whether it really stops the line is decided
 by the simulation, and the answers record what actually happened.
 """
-import numpy as np
-
 from . import config as C
 from .rand import krng
 
 SCENARIO_MIX = ["late_supplier"] * 3 + ["wrong_count"] * 2 + ["high_scrap"] + ["plan_change"] * 2
 FIRST_DAY, LAST_DAY = 20, 165   # keep scenarios away from the edges of the 180 days
+
+# One shared pool of reasons per direction. Planted and normal plan increases draw from
+# the SAME pool, so the reason text cannot give away which changes were planted.
+INCREASE_REASONS = ["Customer pull-in", "Holiday make-up", "Model mix change"]
+DECREASE_REASONS = ["Customer push-out", "Capacity rebalance", "Model mix change"]
 
 
 def sample_scenarios(seed: int) -> list[dict]:
@@ -46,6 +49,8 @@ def sample_scenarios(seed: int) -> list[dict]:
             sc["notice_days"] = int(rng.integers(3, 11))    # change entered this many days before it applies
             sc["length_days"] = int(rng.integers(10, 21))
             sc["factor"] = round(float(rng.uniform(1.25, 1.40)), 2)
+            # own keyed draw, so choosing a reason does not shift any other random choice
+            sc["reason"] = str(krng(seed, "plan_reason", sc["scenario_id"]).choice(INCREASE_REASONS))
         scenarios.append(sc)
     return scenarios
 
@@ -63,6 +68,5 @@ def sample_background_plan_changes(seed: int) -> list[dict]:
             "factor": round(float(rng.choice([0.85, 0.9, 0.95, 1.05, 1.1])), 2),
         })
         up = out[-1]["factor"] > 1
-        out[-1]["reason"] = str(rng.choice(["Customer pull-in", "Holiday make-up", "Model mix change"] if up
-                                           else ["Customer push-out", "Capacity rebalance", "Model mix change"]))
+        out[-1]["reason"] = str(rng.choice(INCREASE_REASONS if up else DECREASE_REASONS))
     return out

@@ -59,7 +59,7 @@ def build_plan(seed, scenarios, enabled):
     for sc in scenarios:
         if sc["type"] == "plan_change" and sc["scenario_id"] in enabled:
             apply(sc["start_day"], sc["start_day"] + sc["notice_days"], sc["length_days"],
-                  sc["factor"], "Customer demand increase", sc["scenario_id"])
+                  sc["factor"], sc["reason"], sc["scenario_id"])
     return plan, changes
 
 
