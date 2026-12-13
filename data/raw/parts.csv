@@ -1,0 +1,22 @@
+part_id,name,supplier_id,unit_cost,qty_per_unit,lead_time_days,safety_stock,order_multiple,single_source
+P001,cell module 24s,S01,410.0,4,28,1920,48,TRUE
+P002,BMS Master Board,S02,185.0,1,21,480,50,TRUE
+P003,BMS Slave Board  ,S02,,4,21,1920,200,yes
+P004,Copper Busbar 150mm,S03,3.4,12,10,4320,1000,N
+P005,Copper Busbar 300mm,S03,5.1,6,10,2160,500,FALSE
+P006,Aluminium Cooling Plate,S04,48.0,2,18,1200,60,Y
+P007,Enclosure Lower Tray,S05,120.0,1,12,480,20,Y
+P008,Enclosure Lid,S05,75.0,1,12,480,20,Y
+P009,Thermal Interface Pad,S06,2.2,8,24,4800,1000,FALSE
+P010,HV Wire Harness,S07,58.0,1,9,360,50,N
+P011,LV Sense Harness,S07,21.0,2,9,720,100,N
+P012,Main Contactor 400V,S08,39.0,2,30,1200,100,TRUE
+P013,Pyro Fuse 400A,S08,27.0,1,30,600,100,Y
+P014,Coolant Hose Assembly,S04,9.5,2,18,960,100,FALSE
+P015,Pack Gasket,S06,6.8,1,24,480,100,no
+P016,M6 Flange Bolt,S03,0.12,40,7,14400,5000,FALSE
+P017,Current Sensor,S02,33.0,1,21,480,50,TRUE
+P018,Vent Valve,S06,4.1,1,24,480,100,FALSE
+P019,HV Connector,S07,16.0,2,9 days,720,100,N
+P020,Label Kit,S03,0.9,1,7,360,500,FALSE
+P009,Thermal Interface Pad (TIM),S06,2.2,8,24,4800,1000,FALSE

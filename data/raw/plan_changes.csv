@@ -1,0 +1,51 @@
+change_date,affected_date,old_units,new_units,reason
+2026-01-08,2026-01-12,120,126,Holiday make-up
+04/13/2026,04/22/2026,120,102,Model mix change
+2026-04-13,2026-04-23,120,102,Model mix change
+2026-03-18,2026-03-23,120,126,Customer pull-in
+2026-03-18,2026-03-24,120,126,Customer pull-in
+2026-03-18,2026-03-25,120,126,Customer pull-in
+2026-02-19,2026-02-27,120,132,Model mix change
+2026-02-19,2026-02-28,120,132,Model mix change
+02/19/2026,03/02/2026,120,132,Model mix change
+2026-03-16,2026-03-19,120,108,Capacity rebalance
+2026-03-16,2026-03-20,120,108,Capacity rebalance
+03/16/2026,03/21/2026,120,108,Capacity rebalance
+2026-04-19,2026-04-27,120,132,Holiday make-up
+2026-04-19,2026-04-28,120,132,Holiday make-up
+2026-04-19,2026-04-29,120,132,Holiday make-up
+2026-04-19,2026-04-30,120,132,Holiday make-up
+08-May-2026,16-May-2026,120,132,Customer pull-in
+2026-05-08,2026-05-18,120,132,Customer pull-in
+2026-05-08,2026-05-19,120,132,Customer pull-in
+2026-05-08,2026-05-20,120,132,Customer pull-in
+04/21/2026,04/27/2026,132,112,Capacity rebalance
+04/21/2026,04/28/2026,132,112,Capacity rebalance
+2026-03-05,2026-03-14,120,163,Customer demand increase
+03/05/2026,03/16/2026,120,163,Customer demand increase
+2026-03-05,2026-03-17,120,163,Customer demand increase
+05-Mar-2026,18-Mar-2026,120,163,Customer demand increase
+03/05/2026,03/19/2026,108,147,
+2026-03-05,2026-03-20,108,147,Customer demand increase
+03/05/2026,03/21/2026,108,147,Customer demand increase
+2026-03-05,2026-03-23,126,171,Customer demand increase
+03/05/2026,03/24/2026,126,171,Customer demand increase
+2026-03-05,2026-03-25,126,171,Customer demand increase
+03/05/2026,03/26/2026,120,163,Customer demand increase
+05/15/2026,05/25/2026,120,160,Customer demand increase
+2026-05-15,2026-05-26,120,160,Customer demand increase
+2026-05-15,2026-05-27,120,160,Customer demand increase
+2026-05-15,2026-05-28,120,160,Customer demand increase
+2026-05-15,2026-05-29,120,160,
+05/15/2026,05/30/2026,120,160,Customer demand increase
+05/15/2026,06/01/2026,120,160,Customer demand increase
+05/15/2026,06/02/2026,120,160,Customer demand increase
+05/15/2026,06/03/2026,120,160,Customer demand increase
+2026-05-15,2026-06-04,120,160,Customer demand increase
+05/15/2026,06/05/2026,120,160,Customer demand increase
+2026-05-15,2026-06-06,120,160,Customer demand increase
+05/15/2026,06/08/2026,120,160,Customer demand increase
+2026-05-15,2026-06-09,120,160,Customer demand increase
+2026-05-15,2026-05-26,120,160,Customer demand increase
+05/15/2026,06/05/2026,120,160,Customer demand increase
+2026-03-18,2026-03-24,120,126,Customer pull-in

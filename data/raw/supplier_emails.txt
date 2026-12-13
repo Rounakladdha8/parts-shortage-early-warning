@@ -1,0 +1,877 @@
+============================================================
+Message-ID: MSG-0001
+Date: Mon, 05 Jan 2026 12:57:00 -0800
+From: logistics@quillon.example
+To: buyer@packplant.example
+Subject: Early delivery PO-10061
+
+Hi,
+Good news: we can deliver PO-10061 one day early, on Tue Jan 6.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0002
+Date: 01/09/2026 4:42 PM
+From: orders@brightfjord.example
+To: buyer@packplant.example
+Subject: Plant holiday notice
+
+Our plant will be closed on 16 January 2026 for a public holiday. Shipments already confirmed are not affected.
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0003
+Date: 2026-01-10 18:01
+From: a.marsh@quillon.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 5% price increase on new orders from next quarter.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0004
+Date: Wed, 14 Jan 2026 08:02:00 -0800
+From: supplychain@velmora.example
+To: buyer@packplant.example
+Subject: Order confirmation - Coolant Hose Assembly
+
+Hello,
+Confirming our Coolant Hose Assembly shipment is on schedule for 16.01.. No changes.
+
+-- 
+Velmora Thermal
+
+============================================================
+Message-ID: MSG-0005
+Date: 2026-01-15 14:21
+From: a.marsh@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Invoice INV-85737
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0006
+Date: 01/15/2026 5:53 PM
+From: a.marsh@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10098
+
+Hello,
+Confirming PO-10098 is on schedule for 01/20/2026. No changes.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0007
+Date: 01/18/2026 6:20 AM
+From: k.ito@kestrelcell.example
+To: buyer@packplant.example
+Subject: Order confirmation - Cell Module 24S
+
+Hello,
+Confirming our Cell Module 24S shipment is on schedule for 2026-01-24. No changes.
+
+-- 
+Kestrel Cell Works
+
+============================================================
+Message-ID: MSG-0008
+Date: 2026-01-27 08:21
+From: logistics@tidepoolmat.example
+To: buyer@packplant.example
+Subject: Invoice INV-73562
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Tidepool Materials
+
+============================================================
+Message-ID: MSG-0009
+Date: Thu, 29 Jan 2026 08:07:00 -0800
+From: logistics@quillon.example
+To: buyer@packplant.example
+Subject: Invoice INV-90520
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0010
+Date: 2026-02-09 18:20
+From: supplychain@velmora.example
+To: buyer@packplant.example
+Subject: Invoice INV-84843
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Velmora Thermal
+
+============================================================
+Message-ID: MSG-0011
+Date: Wed, 11 Feb 2026 17:07:00 -0800
+From: a.marsh@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Plant holiday notice
+
+Our plant will be closed on Feb 26, 2026 for a public holiday. Shipments already confirmed are not affected.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0012
+Date: Wed, 11 Feb 2026 17:30:00 -0800
+From: supplychain@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Order confirmation - label kits
+
+Hello,
+Confirming our label kits shipment is on schedule for 02/17/2026. No changes.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0013
+Date: 02/16/2026 2:12 PM
+From: k.ito@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Early delivery PO-10105
+
+Hi,
+Good news: we can deliver PO-10105 one day early, on Feb 16, 2026.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0014
+Date: 2026-02-19 06:22
+From: orders@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Invoice INV-83542
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0015
+Date: Sat, 21 Feb 2026 08:17:00 -0800
+From: a.marsh@kestrelcell.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 4% price increase on new orders from next quarter.
+
+-- 
+Kestrel Cell Works
+
+============================================================
+Message-ID: MSG-0016
+Date: Sat, 21 Feb 2026 06:07:00 -0800
+From: supplychain@brightfjord.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 4% price increase on new orders from next quarter.
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0017
+Date: 2026-02-25 12:23
+From: orders@velmora.example
+To: buyer@packplant.example
+Subject: Order confirmation - cooling plates
+
+Hello,
+Confirming our cooling plates shipment is on schedule for 01.03.2026. No changes.
+
+-- 
+Velmora Thermal
+
+============================================================
+Message-ID: MSG-0018
+Date: 03/02/2026 11:59 AM
+From: orders@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Invoice INV-90687
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0019
+Date: Fri, 06 Mar 2026 10:06:00 -0800
+From: a.marsh@tidepoolmat.example
+To: buyer@packplant.example
+Subject: RE: PO-10132 - revised ship date
+
+Hi team,
+
+Due to a machine breakdown, PO-10132 (1500 pcs gasket) will now arrive on Mar 8, 2026 instead of 2026-03-07.
+
+Apologies for the trouble.
+
+-- 
+Tidepool Materials
+
+============================================================
+Message-ID: MSG-0020
+Date: 03/07/2026 9:48 AM
+From: logistics@kestrelcell.example
+To: buyer@packplant.example
+Subject: Invoice INV-55135
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Kestrel Cell Works
+
+============================================================
+Message-ID: MSG-0021
+Date: 2026-03-08 08:28
+From: a.marsh@quillon.example
+To: buyer@packplant.example
+Subject: Invoice INV-67190
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0022
+Date: 2026-03-09 16:20
+From: a.marsh@brightfjord.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10137
+
+Hello,
+Confirming PO-10137 is on schedule for 14.03.2026. No changes.
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0023
+Date: 03/13/2026 6:03 PM
+From: supplychain@harrowlane.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10141
+
+Hello,
+Confirming PO-10141 is on schedule for Wed Mar 18. No changes.
+
+-- 
+Harrow Lane Wiring
+
+============================================================
+Message-ID: MSG-0024
+Date: Mon, 16 Mar 2026 10:32:00 -0800
+From: orders@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Early delivery PO-10143
+
+Hi,
+Good news: we can deliver PO-10143 one day early, on 03/16/2026.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0025
+Date: 2026-03-16 18:24
+From: supplychain@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 3% price increase on new orders from next quarter.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0026
+Date: 2026-03-19 15:57
+From: k.ito@quillon.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10156
+
+Hello,
+Confirming PO-10156 is on schedule for March 25. No changes.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0027
+Date: Fri, 20 Mar 2026 07:16:00 -0800
+From: supplychain@quillon.example
+To: buyer@packplant.example
+Subject: Good news - tray
+
+Hi,
+Good news: we can deliver our tray shipment one day early, on 03/20/2026.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0028
+Date: 2026-03-27 08:29
+From: supplychain@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Plant holiday notice
+
+Our plant will be closed on 04/01/2026 for a public holiday. Shipments already confirmed are not affected.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0029
+Date: Sat, 28 Mar 2026 18:27:00 -0800
+From: supplychain@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Plant holiday notice
+
+Our plant will be closed on Tue Apr 14 for a public holiday. Shipments already confirmed are not affected.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0030
+Date: Tue, 31 Mar 2026 11:38:00 -0800
+From: orders@tidepoolmat.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10161
+
+Hello,
+Confirming PO-10161 is on schedule for 2026-04-06. No changes.
+
+-- 
+Tidepool Materials
+
+============================================================
+Message-ID: MSG-0031
+Date: Tue, 31 Mar 2026 15:52:00 -0800
+From: a.marsh@harrowlane.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10180
+
+Hello,
+Confirming PO-10180 is on schedule for April 2. No changes.
+
+-- 
+Harrow Lane Wiring
+
+============================================================
+Message-ID: MSG-0032
+Date: 2026-04-03 18:42
+From: a.marsh@tidepoolmat.example
+To: buyer@packplant.example
+Subject: Good news - gasket
+
+Hi,
+Good news: we can deliver our gasket shipment one day early, on 4-Apr.
+
+-- 
+Tidepool Materials
+
+============================================================
+Message-ID: MSG-0033
+Date: 04/04/2026 2:56 PM
+From: a.marsh@brightfjord.example
+To: buyer@packplant.example
+Subject: Plant holiday notice
+
+Our plant will be closed on 23.04. for a public holiday. Shipments already confirmed are not affected.
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0034
+Date: Tue, 07 Apr 2026 15:57:00 -0800
+From: a.marsh@brightfjord.example
+To: buyer@packplant.example
+Subject: RE: PO-10160 - revised ship date
+
+Hi team,
+
+Due to carrier capacity problems, PO-10160 (1600 pcs fuse 400A) will now arrive on 16.04.2026 instead of 12.04..
+
+Apologies for the trouble.
+
+> On 12.04., buyer@packplant.example wrote:
+> Please confirm PO-10160 delivers on 12.04..
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0035
+Date: Thu, 09 Apr 2026 16:33:00 -0800
+From: supplychain@brightfjord.example
+To: buyer@packplant.example
+Subject: Delivery update PO-10159
+
+Quick heads-up: PO-10159 slips about 2 days (customs clearance). New ETA 14.04.2026.
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0036
+Date: 04/10/2026 1:32 PM
+From: supplychain@quillon.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 3% price increase on new orders from next quarter.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0037
+Date: Sun, 12 Apr 2026 15:41:00 -0800
+From: logistics@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: URGENT: schedule change
+
+Hi team,
+
+Due to carrier capacity problems, PO-10183 (40000 pcs M6 bolts) will now arrive on April 17 instead of April 16.
+
+Apologies for the trouble.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0038
+Date: Sun, 12 Apr 2026 09:56:00 -0800
+From: orders@quillon.example
+To: buyer@packplant.example
+Subject: Plant holiday notice
+
+Our plant will be closed on Mon Apr 27 for a public holiday. Shipments already confirmed are not affected.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0039
+Date: Mon, 13 Apr 2026 13:37:00 -0800
+From: orders@velmora.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 5% price increase on new orders from next quarter.
+
+-- 
+Velmora Thermal
+
+============================================================
+Message-ID: MSG-0040
+Date: 04/16/2026 2:29 PM
+From: k.ito@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10184
+
+Hello,
+Confirming PO-10184 is on schedule for April 20. No changes.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0041
+Date: 04/16/2026 1:05 PM
+From: k.ito@brightfjord.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10176
+
+Hello,
+Confirming PO-10176 is on schedule for 20.04.2026. No changes.
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0042
+Date: 2026-04-23 10:48
+From: a.marsh@harrowlane.example
+To: buyer@packplant.example
+Subject: Delivery update PO-10201
+
+Hello,
+Unfortunately we have port congestion. The LV harness for PO-10201 is pushed to Mon May 4. Please plan accordingly.
+
+-- 
+Harrow Lane Wiring
+
+============================================================
+Message-ID: MSG-0043
+Date: Sun, 26 Apr 2026 13:27:00 -0800
+From: orders@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Early delivery PO-10205
+
+Hi,
+Good news: we can deliver PO-10205 one day early, on 04/27/2026.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0044
+Date: 2026-04-29 12:45
+From: orders@velmora.example
+To: buyer@packplant.example
+Subject: Order confirmation - coolant hoses
+
+Hello,
+Confirming our coolant hoses shipment is on schedule for 01.05.2026. No changes.
+
+-- 
+Velmora Thermal
+
+============================================================
+Message-ID: MSG-0045
+Date: Sat, 02 May 2026 16:52:00 -0800
+From: k.ito@brightfjord.example
+To: buyer@packplant.example
+Subject: Invoice INV-82920
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0046
+Date: Mon, 04 May 2026 09:28:00 -0800
+From: k.ito@tidepoolmat.example
+To: buyer@packplant.example
+Subject: Delivery update PO-10200
+
+Dear buyer,
+We regret to inform you that PO-10200 cannot ship as planned because of port congestion.
+Revised delivery: May 11, 2026.
+
+-- 
+Tidepool Materials
+
+============================================================
+Message-ID: MSG-0047
+Date: 2026-05-07 10:39
+From: orders@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10204
+
+Hello,
+Confirming PO-10204 is on schedule for 2026-05-09. No changes.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0048
+Date: Thu, 07 May 2026 12:23:00 -0800
+From: orders@velmora.example
+To: buyer@packplant.example
+Subject: Invoice INV-88210
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Velmora Thermal
+
+============================================================
+Message-ID: MSG-0049
+Date: 05/09/2026 5:51 PM
+From: orders@velmora.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10214
+
+Hello,
+Confirming PO-10214 is on schedule for 12.05.. No changes.
+
+-- 
+Velmora Thermal
+
+============================================================
+Message-ID: MSG-0050
+Date: 2026-05-12 10:40
+From: orders@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10210
+
+Hello,
+Confirming PO-10210 is on schedule for 2026-05-14. No changes.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0051
+Date: 2026-05-13 18:37
+From: k.ito@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Early delivery PO-10212
+
+Hi,
+Good news: we can deliver PO-10212 one day early, on 13-May.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0052
+Date: Wed, 13 May 2026 12:46:00 -0800
+From: supplychain@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 3% price increase on new orders from next quarter.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0053
+Date: 2026-05-17 09:01
+From: a.marsh@quillon.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10225
+
+Hello,
+Confirming PO-10225 is on schedule for Sat May 23. No changes.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0054
+Date: 05/18/2026 8:33 AM
+From: supplychain@tidepoolmat.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10219
+
+Hello,
+Confirming PO-10219 is on schedule for 22-May. No changes.
+
+-- 
+Tidepool Materials
+
+============================================================
+Message-ID: MSG-0055
+Date: 05/20/2026 6:39 PM
+From: orders@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Invoice INV-99831
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0056
+Date: 05/30/2026 7:38 AM
+From: k.ito@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10231
+
+Hello,
+Confirming PO-10231 is on schedule for 4-Jun. No changes.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0057
+Date: 2026-05-31 11:56
+From: k.ito@brightfjord.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 3% price increase on new orders from next quarter.
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0058
+Date: 06/04/2026 2:26 PM
+From: supplychain@brightfjord.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 3% price increase on new orders from next quarter.
+
+-- 
+Brightfjord Power Components
+
+============================================================
+Message-ID: MSG-0059
+Date: Sat, 06 Jun 2026 09:34:00 -0800
+From: orders@tidepoolmat.example
+To: buyer@packplant.example
+Subject: Delay notice - TIM pad
+
+Quick heads-up: PO-10238 slips about 2 days (customs clearance). New ETA 2026-06-11.
+
+-- 
+Tidepool Materials
+
+============================================================
+Message-ID: MSG-0060
+Date: 2026-06-08 16:52
+From: logistics@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Early delivery PO-10262
+
+Hi,
+Good news: we can deliver PO-10262 one day early, on June 10.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0061
+Date: Wed, 10 Jun 2026 18:46:00 -0800
+From: orders@harrowlane.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10267
+
+Hello,
+Confirming PO-10267 is on schedule for June 14. No changes.
+
+-- 
+Harrow Lane Wiring
+
+============================================================
+Message-ID: MSG-0062
+Date: 2026-06-11 09:18
+From: orders@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Plant holiday notice
+
+Our plant will be closed on Wed Jun 24 for a public holiday. Shipments already confirmed are not affected.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0063
+Date: 06/12/2026 7:55 AM
+From: logistics@velmora.example
+To: buyer@packplant.example
+Subject: Confirmation PO-10255
+
+Hello,
+Confirming PO-10255 is on schedule for 17 June 2026. No changes.
+
+-- 
+Velmora Thermal
+
+============================================================
+Message-ID: MSG-0064
+Date: 06/14/2026 6:28 PM
+From: supplychain@quillon.example
+To: buyer@packplant.example
+Subject: Delay notice - lid
+
+Hello,
+Unfortunately we have a raw material shortage. The lid for PO-10258 is pushed to 06/18/2026. Please plan accordingly.
+
+-- 
+Quillon Enclosures
+
+============================================================
+Message-ID: MSG-0065
+Date: Mon, 15 Jun 2026 17:49:00 -0800
+From: a.marsh@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Order confirmation - Current Sensor
+
+Hello,
+Confirming our Current Sensor shipment is on schedule for 2026-06-18. No changes.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0066
+Date: Tue, 16 Jun 2026 08:21:00 -0800
+From: orders@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Price adjustment
+
+Please note a 5% price increase on new orders from next quarter.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0067
+Date: Sun, 21 Jun 2026 18:43:00 -0800
+From: k.ito@ridgewaymetal.example
+To: buyer@packplant.example
+Subject: Invoice INV-95714
+
+Please find our invoice attached. Payment terms net 30.
+
+-- 
+Ridgeway Metalform
+
+============================================================
+Message-ID: MSG-0068
+Date: Mon, 22 Jun 2026 14:33:00 -0800
+From: supplychain@northbaycircuit.example
+To: buyer@packplant.example
+Subject: Plant holiday notice
+
+Our plant will be closed on Jul 10, 2026 for a public holiday. Shipments already confirmed are not affected.
+
+-- 
+Northbay Circuit Co.
+
+============================================================
+Message-ID: MSG-0069
+Date: 2026-07-03 12:22
+From: a.marsh@harrowlane.example
+To: buyer@packplant.example
+Subject: Good news - high voltage harness
+
+Hi,
+Good news: we can deliver our high voltage harness shipment one day early, on July 4.
+
+-- 
+Harrow Lane Wiring

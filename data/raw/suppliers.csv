@@ -1,0 +1,10 @@
+supplier_id,name,region,on_time_rate
+S01,Kestrel Cell Works,Asia,0.88
+S02,Northbay Circuit Co.,Asia,0.92
+S03,Ridgeway Metalform,North America,95%
+S04,Velmora Thermal,europe,0.85
+S05,Quillon Enclosures,North America,93%
+S06,Tidepool Materials,Asia,0.8
+S07,Harrow Lane Wiring,,96%
+S08,Brightfjord Power Components,Europe,0.82
+s06 ,Tidepool Materials,Asia,0.8

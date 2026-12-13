@@ -1,0 +1,109 @@
+{
+  "seed": 42,
+  "scenarios": [
+    {
+      "scenario_id": "SC1",
+      "type": "late_supplier",
+      "part_id": "P011",
+      "delay_days": 13,
+      "email_prob": 0.75,
+      "first_signal_source": "PO overdue",
+      "caused_stop": true,
+      "start_date": "2026-02-05",
+      "first_signal_date": "2026-02-19",
+      "po_id": "PO-10121",
+      "promised_date": "2026-02-18",
+      "actual_date": "2026-03-03"
+    },
+    {
+      "scenario_id": "SC2",
+      "type": "wrong_count",
+      "part_id": "P002",
+      "loss_fraction": 0.51,
+      "note_prob": 0.6,
+      "first_signal_source": "shift note",
+      "caused_stop": true,
+      "start_date": "2026-02-13",
+      "first_signal_date": "2026-02-14",
+      "loss_qty": 494,
+      "note_date": "2026-02-14"
+    },
+    {
+      "scenario_id": "SC3",
+      "type": "plan_change",
+      "part_id": null,
+      "notice_days": 9,
+      "length_days": 13,
+      "factor": 1.36,
+      "first_signal_source": "plan change entered",
+      "caused_stop": true,
+      "start_date": "2026-03-05",
+      "first_signal_date": "2026-03-05"
+    },
+    {
+      "scenario_id": "SC4",
+      "type": "late_supplier",
+      "part_id": "P001",
+      "delay_days": 12,
+      "email_prob": 0.75,
+      "first_signal_source": "PO overdue",
+      "caused_stop": false,
+      "start_date": "2026-03-22",
+      "first_signal_date": "2026-04-10",
+      "po_id": "PO-10148",
+      "promised_date": "2026-04-09",
+      "actual_date": "2026-04-21"
+    },
+    {
+      "scenario_id": "SC5",
+      "type": "late_supplier",
+      "part_id": "P011",
+      "delay_days": 9,
+      "email_prob": 0.75,
+      "first_signal_source": "supplier email",
+      "caused_stop": true,
+      "start_date": "2026-04-16",
+      "first_signal_date": "2026-04-23",
+      "po_id": "PO-10201",
+      "promised_date": "2026-04-25",
+      "actual_date": "2026-05-04",
+      "email_date": "2026-04-23"
+    },
+    {
+      "scenario_id": "SC6",
+      "type": "high_scrap",
+      "part_id": "P015",
+      "length_days": 13,
+      "part_scrap_rate": 0.6,
+      "pack_scrap_rate": 0.06,
+      "first_signal_source": "production scrap",
+      "caused_stop": false,
+      "start_date": "2026-04-26",
+      "first_signal_date": "2026-04-26"
+    },
+    {
+      "scenario_id": "SC7",
+      "type": "plan_change",
+      "part_id": null,
+      "notice_days": 10,
+      "length_days": 16,
+      "factor": 1.33,
+      "first_signal_source": "plan change entered",
+      "caused_stop": true,
+      "start_date": "2026-05-15",
+      "first_signal_date": "2026-05-15"
+    },
+    {
+      "scenario_id": "SC8",
+      "type": "wrong_count",
+      "part_id": "P008",
+      "loss_fraction": 0.51,
+      "note_prob": 0.6,
+      "first_signal_source": "cycle count gap",
+      "caused_stop": true,
+      "start_date": "2026-06-11",
+      "first_signal_date": "2026-06-15",
+      "loss_qty": 370
+    }
+  ]
+}

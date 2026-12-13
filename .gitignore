@@ -1,0 +1,11 @@
+# secrets - never commit
+.env
+# held-out evaluation runs are regenerated from seeds (python -m src.generate.generate --eval)
+data/eval_runs/
+answers/eval_runs/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+# local database (rebuilt by the pipeline)
+*.sqlite
