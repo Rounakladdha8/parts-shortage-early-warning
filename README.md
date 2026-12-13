@@ -140,8 +140,4 @@ uses it, and `.env` is never committed.
 - `docs/project_rules.md`: the honesty rules
 - `tests/`: tests, including guards that stop the pipeline and app from reading the answer key
 
-## How it was built
 
-I built this project with AI coding tools (Claude Code). I set the question, the rules and the design
-decisions, worked one phase at a time, reviewed each phase's tests and results before moving on, and
-wrote the part alias file by hand. `CLAUDE.md` holds the instructions the AI tool worked under.
